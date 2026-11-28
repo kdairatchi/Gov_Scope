@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-28T12:05:17+00:00",
+  "domain": "belastingles.nl",
+  "ldhName": "belastingles.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns.dma.nl",
+    "ns2.dma.nl",
+    "ns3.dma.nl"
+  ],
+  "entities": [
+    "POD002715-DMACS",
+    "POD002715-DMACS",
+    "DMA001923-DMACS",
+    "0000"
+  ]
+}

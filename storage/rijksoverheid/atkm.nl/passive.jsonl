@@ -1,1 +1,9 @@
-{"host": "www.atkm.nl", "source": "commoncrawl", "first_seen": "2026-11-27T11:49:56+00:00", "last_seen": "2026-11-27T11:49:56+00:00"}
+{"host": "bezwaar.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "feedback.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "feeds.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "kp-melding.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "meldingen.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "opendata.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "toi-melding.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "www.atkm.nl", "source": "commoncrawl", "first_seen": "2026-11-27T11:49:56+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}
+{"host": "www.atkm.nl", "source": "crtsh", "first_seen": "2026-11-28T11:59:02+00:00", "last_seen": "2026-11-28T11:59:02+00:00"}

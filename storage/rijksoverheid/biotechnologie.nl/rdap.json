@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-28T12:13:33+00:00",
+  "domain": "biotechnologie.nl",
+  "ldhName": "biotechnologie.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ivy.ns.cloudflare.com",
+    "jay.ns.cloudflare.com"
+  ],
+  "entities": [
+    "FIG002553-TRAIP",
+    "ICG000361-TRAIP",
+    "NCO000744-TRAIP",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

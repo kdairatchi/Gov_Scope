@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-28T12:09:45+00:00",
+  "domain": "biedboek.nl",
+  "ldhName": "biedboek.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.argewebhosting.eu",
+    "ns2.argewebhosting.com",
+    "ns3.argewebhosting.nl"
+  ],
+  "entities": [
+    "HEE006083-FIRST",
+    "RIJ033609-FIRST",
+    "RIJ033610-FIRST",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

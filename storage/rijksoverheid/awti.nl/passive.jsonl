@@ -1,1 +1,15 @@
-{"host": "www.awti.nl", "source": "commoncrawl", "first_seen": "2026-11-27T11:50:56+00:00", "last_seen": "2026-11-27T11:50:56+00:00"}
+{"host": "autodiscover.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "english.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "feeds.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "feeds.english.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "kennisbank.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "magazines.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "magazines.english.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "magazinesintern.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "magazinesintern.english.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "opendata.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "opendata.english.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "rdgateway.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "www.autodiscover.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "www.awti.nl", "source": "commoncrawl", "first_seen": "2026-11-27T11:50:56+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}
+{"host": "www.awti.nl", "source": "crtsh", "first_seen": "2026-11-28T12:00:28+00:00", "last_seen": "2026-11-28T12:00:28+00:00"}

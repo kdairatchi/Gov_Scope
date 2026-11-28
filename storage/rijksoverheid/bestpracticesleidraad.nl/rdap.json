@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-28T12:08:11+00:00",
+  "domain": "bestpracticesleidraad.nl",
+  "ldhName": "bestpracticesleidraad.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.eurodns.com",
+    "ns2.eurodns.com",
+    "ns3.eurodns.com",
+    "ns4.eurodns.com"
+  ],
+  "entities": [
+    "RAD017787-EUDNS",
+    "RAD017786-EUDNS",
+    "ADL000341-EUDNS",
+    "0000"
+  ]
+}

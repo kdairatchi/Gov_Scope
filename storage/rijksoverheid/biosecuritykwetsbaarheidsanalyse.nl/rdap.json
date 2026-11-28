@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-28T12:12:11+00:00",
+  "domain": "biosecuritykwetsbaarheidsanalyse.nl",
+  "ldhName": "biosecuritykwetsbaarheidsanalyse.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.elonisas.nl",
+    "ns2.elonisas.nl"
+  ],
+  "entities": [
+    "ELO001257-METAR",
+    "ELO001257-METAR",
+    "BUR054069-METAR",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

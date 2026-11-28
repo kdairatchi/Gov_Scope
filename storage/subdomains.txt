@@ -440,6 +440,7 @@ amlc.ont.belastingdienst.nl
 amlceu.acc.belastingdienst.nl
 amlcnl.acc.belastingdienst.nl
 amx.belastingdienst.nl
+anbi.belastingdienst.nl
 apbldexta1.belastingdienst.nl
 apbldexte1.belastingdienst.nl
 apbldexti1.belastingdienst.nl
@@ -544,6 +545,7 @@ cap-uht.acc.belastingdienst.nl
 cap-uht.belastingdienst.nl
 cap.om.belastingdienst.nl
 captiveportal.belastingdienst.nl
+carriere.belastingdienst.nl
 cciwebstats.belastingdienst.nl
 ccn2.belastingdienst.nl
 centraalaanspreekpuntpensioenen.acc.belastingdienst.nl
@@ -568,6 +570,7 @@ ctstest4k.belastingdienst.nl
 ctstest4k2.belastingdienst.nl
 dac7.acc.belastingdienst.nl
 dac7.belastingdienst.nl
+dac8.acc.belastingdienst.nl
 datumprikker.belastingdienst.nl
 dbcrco.belastingdienst.nl
 dbpmo.belastingdienst.nl
@@ -655,6 +658,7 @@ fibz2.acc.belastingdienst.nl
 filetransfer.belastingdienst.nl
 filetransfer.ont.belastingdienst.nl
 fiod.acc.belastingdienst.nl
+fiscaaldienstverleners.belastingdienst.nl
 fmis.acc.belastingdienst.nl
 fmis.belastingdienst.nl
 fortescloud.acc.belastingdienst.nl
@@ -688,6 +692,7 @@ gpa-rest-test.belastingdienst.nl
 gpi.acc.belastingdienst.nl
 gpi.belastingdienst.nl
 gsa-rest-test.belastingdienst.nl
+gtmb.acc.belastingdienst.nl
 gtmb.belastingdienst.nl
 gtmb.str10.acc.belastingdienst.nl
 gtmb.str10.tst.belastingdienst.nl
@@ -709,6 +714,7 @@ gtmdperf.acc.belastingdienst.nl
 gtmt.belastingdienst.nl
 gtmt.str13.tst.belastingdienst.nl
 gtmx.acc.belastingdienst.nl
+gtmz.acc.belastingdienst.nl
 gtmz.belastingdienst.nl
 gtmz.str10.acc.belastingdienst.nl
 gtmz.str10.tst.belastingdienst.nl
@@ -735,6 +741,7 @@ incassomachtigen.acc.belastingdienst.nl
 incassomachtigen.belastingdienst.nl
 incassomachtigen.str10.acc.belastingdienst.nl
 incassomachtigen.str11.acc.belastingdienst.nl
+incassomachtigen.str12.acc.belastingdienst.nl
 incassomachtigen.str13.acc.belastingdienst.nl
 incassomachtigen.str14.acc.belastingdienst.nl
 inkoopportaal.belastingdienst.nl
@@ -768,6 +775,8 @@ kennisgroepen.belastingdienst.nl
 kennisnetwerk.acc.belastingdienst.nl
 kennisnetwerk.belastingdienst.nl
 ketentestnvr.belastingdienst.nl
+kois-test.belastingdienst.nl
+kois-token-test.belastingdienst.nl
 kp-moss-ut.tst.belastingdienst.nl
 le-webservices-beta.belastingdienst.nl
 le-webservices.belastingdienst.nl
@@ -775,6 +784,8 @@ leereco.acc.belastingdienst.nl
 leereco.belastingdienst.nl
 leiderschap.belastingdienst.nl
 leiderschapp.belastingdienst.nl
+login.acc.belastingdienst.nl
+login.oauth.acc.belastingdienst.nl
 lrbh2ha.belastingdienst.nl
 lrbh2hb.belastingdienst.nl
 mail.bac.belastingdienst.nl
@@ -942,6 +953,8 @@ over-ons.belastingdienst.nl
 ovverklaringen.acc.belastingdienst.nl
 ovverklaringen.belastingdienst.nl
 p285st201.utsjaca01.belastingdienst.nl
+pentest-multisite.acc.belastingdienst.nl
+pentest-singlesite.acc.belastingdienst.nl
 pgw.acc.belastingdienst.nl
 pgw.belastingdienst.nl
 pih.acc.belastingdienst.nl
@@ -994,6 +1007,7 @@ rijkskantoorproxy.belastingdienst.nl
 rmt.belastingdienst.nl
 roomreservation.belastingdienst.nl
 router.bac.belastingdienst.nl
+rulings.belastingdienst.nl
 rut.belastingdienst.nl
 rvig-productie.belastingdienst.nl
 rvig-proeftuin.belastingdienst.nl
@@ -1007,6 +1021,7 @@ sa-tst.belastingdienst.nl
 sa.belastingdienst.nl
 sadp.acc.belastingdienst.nl
 sadp.belastingdienst.nl
+salarisprofessionals.belastingdienst.nl
 samenwerkruimten-acc.belastingdienst.nl
 samenwerkruimten-conf.belastingdienst.nl
 samenwerkruimten-intern-acc.belastingdienst.nl
@@ -1045,6 +1060,7 @@ smtp31.belastingdienst.nl
 smtp32.belastingdienst.nl
 smtp81.belastingdienst.nl
 smtp82.belastingdienst.nl
+sollicitatieformulier.belastingdienst.nl
 sorry.belastingdienst.nl
 sorry.ont.belastingdienst.nl
 splunksyslog.dmz.belastingdienst.nl
@@ -1052,6 +1068,7 @@ stadvanced.belastingdienst.nl
 start.belastingdienst.nl
 startportaal.belastingdienst.nl
 startportaal1.belastingdienst.nl
+stichtingenvereniging.belastingdienst.nl
 stturn-tst.belastingdienst.nl
 stturn.belastingdienst.nl
 stturn1-tst.belastingdienst.nl
@@ -1246,6 +1263,7 @@ zta-ont.belastingdienst.nl
 zta-ota.belastingdienst.nl
 zta.belastingdienst.nl
 belastingles.nl
+mail.belastingles.nl
 old.belastingles.nl
 www.belastingles.nl
 benchmarkenindepubliekesector.nl
@@ -1337,6 +1355,7 @@ acceptatie.webservices.bigregister.nl
 acceptatie.zoeken.bigregister.nl
 advieswijzer.bigregister.nl
 api.bigregister.nl
+auth.bigregister.nl
 behandel.bigregister.nl
 beheer.bigregister.nl
 bigregister.nl
@@ -1366,6 +1385,7 @@ biosecurityvulnerabilityscan.nl
 www.biosecurityvulnerabilityscan.nl
 biosecurityzelfscan.nl
 www.biosecurityzelfscan.nl
+autodiscover.biotechnologie.nl
 biotechnologie.nl
 cdn.biotechnologie.nl
 www.biotechnologie.nl

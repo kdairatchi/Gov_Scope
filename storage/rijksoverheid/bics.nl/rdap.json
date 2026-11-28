@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-28T12:08:39+00:00",
+  "domain": "bics.nl",
+  "ldhName": "bics.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.oxilion.nl",
+    "ns2.oxilion.nl",
+    "ns3.oxilion.net"
+  ],
+  "entities": [
+    "TRI022611-OPENP",
+    "TRI022611-OPENP",
+    "TRI022611-OPENP",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}
