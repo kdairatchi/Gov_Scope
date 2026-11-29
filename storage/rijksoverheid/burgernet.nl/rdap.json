@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-29T11:36:08+00:00",
+  "domain": "burgernet.nl",
+  "ldhName": "burgernet.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.yourdomainprovider.net",
+    "ns2.yourdomainprovider.net",
+    "ns3.yourdomainprovider.net"
+  ],
+  "entities": [
+    "POL026393-METAR",
+    "POL026393-METAR",
+    "POL026392-METAR",
+    "0000"
+  ]
+}

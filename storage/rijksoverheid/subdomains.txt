@@ -1400,7 +1400,9 @@ quest.bodemrichtlijn.nl
 www.bodemrichtlijn.nl
 bodemvizier.nl
 mail.bodemvizier.nl
+webmail.bodemvizier.nl
 www.bodemvizier.nl
+autodiscover.bofeb.nl
 bofeb.nl
 mail.bofeb.nl
 mijn.bofeb.nl
@@ -1410,6 +1412,8 @@ acs-acpt.brabant.nl
 acs.brabant.nl
 api-acpt.brabant.nl
 api.brabant.nl
+api.meldingen-acpt.brabant.nl
+api.meldingen.brabant.nl
 apim.brabant.nl
 app.brabant.nl
 aris.brabant.nl
@@ -1453,7 +1457,9 @@ calendartst.brabant.nl
 campagne.brabant.nl
 commissaris.brabant.nl
 connect-with.brabant.nl
+corsa-acpt-api.brabant.nl
 corsa-acpt.brabant.nl
+corsa-api.brabant.nl
 corsa.brabant.nl
 corsa2018-acpt.brabant.nl
 corsa2023.brabant.nl
@@ -1516,6 +1522,8 @@ mail231.brabant.nl
 mail240.brabant.nl
 mail241.brabant.nl
 mailfilter.brabant.nl
+meldingen-acpt.brabant.nl
+meldingen.brabant.nl
 mijnadministratie-acpt.brabant.nl
 mijnadministratie.brabant.nl
 mik-acpt.brabant.nl
@@ -1545,6 +1553,8 @@ s4p.brabant.nl
 samenwerken.brabant.nl
 signing.pre.brabant.nl
 sis.brabant.nl
+sjablonen-acpt.brabant.nl
+sjablonen.brabant.nl
 slechtvalk.brabant.nl
 sltn.bzv.brabant.nl
 specials-acpt.brabant.nl
@@ -1596,6 +1606,7 @@ web.test.brba.nl
 www.brba.nl
 acc.broloket.nl
 broloket.nl
+dev.broloket.nl
 www.broloket.nl
 bron.nl
 mijn.bron.nl

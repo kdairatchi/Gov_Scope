@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-29T11:36:36+00:00",
+  "domain": "c2000.nl",
+  "ldhName": "c2000.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.yourdomainprovider.net",
+    "ns2.yourdomainprovider.net",
+    "ns3.yourdomainprovider.net"
+  ],
+  "entities": [
+    "POL026393-METAR",
+    "POL026393-METAR",
+    "POL026392-METAR",
+    "0000"
+  ]
+}

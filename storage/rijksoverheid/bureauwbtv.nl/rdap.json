@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-29T11:35:53+00:00",
+  "domain": "bureauwbtv.nl",
+  "ldhName": "bureauwbtv.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.eurodns.com",
+    "ns2.eurodns.com",
+    "ns3.eurodns.com",
+    "ns4.eurodns.com"
+  ],
+  "entities": [
+    "ADL000341-EUDNS",
+    "RAD017823-EUDNS",
+    "RAD017822-EUDNS",
+    "0000"
+  ]
+}

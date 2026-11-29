@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-11-29T11:36:24+00:00",
+  "domain": "cabinetspecialenvoy.com",
+  "ldhName": "CABINETSPECIALENVOY.COM",
+  "status": [
+    "client transfer prohibited"
+  ],
+  "nameservers": [
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
+  ],
+  "entities": [
+    "1647"
+  ]
+}

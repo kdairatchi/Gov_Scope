@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-11-29T11:32:28+00:00",
+  "domain": "bofeb.nl",
+  "ldhName": "bofeb.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.serviceprovider.nl",
+    "ns2.serviceprovider.nl",
+    "ns3.serviceprovider.nl",
+    "ns4.serviceprovider.nl"
+  ],
+  "entities": [
+    "VEE000104-INTER",
+    "BOS000178-INTER",
+    "ERA000015-INTER",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

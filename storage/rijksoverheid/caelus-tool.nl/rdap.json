@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-29T11:37:01+00:00",
+  "domain": "caelus-tool.nl",
+  "ldhName": "caelus-tool.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns-1376.awsdns-44.org",
+    "ns-1915.awsdns-47.co.uk",
+    "ns-527.awsdns-01.net",
+    "ns-57.awsdns-07.com"
+  ],
+  "entities": [
+    "DIE039938-RIJKS",
+    "RIJ038642-RIJKS",
+    "DIE039938-RIJKS",
+    "0000"
+  ]
+}

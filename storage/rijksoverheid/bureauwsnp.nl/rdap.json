@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-29T11:35:58+00:00",
+  "domain": "bureauwsnp.nl",
+  "ldhName": "bureauwsnp.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.eurodns.com",
+    "ns2.eurodns.com",
+    "ns3.eurodns.com",
+    "ns4.eurodns.com"
+  ],
+  "entities": [
+    "RAD017817-EUDNS",
+    "RAD017816-EUDNS",
+    "ADL000341-EUDNS",
+    "0000"
+  ]
+}

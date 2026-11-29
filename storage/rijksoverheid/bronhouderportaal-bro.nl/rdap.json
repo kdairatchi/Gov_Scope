@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-29T11:34:11+00:00",
+  "domain": "bronhouderportaal-bro.nl",
+  "ldhName": "bronhouderportaal-bro.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "nsauth1.introweb.nl",
+    "nsauth2.introweb.nl",
+    "nsauth3.introweb.net"
+  ],
+  "entities": [
+    "TNO000631-INTWN",
+    "TNO000530-INTWN",
+    "TNO000631-INTWN",
+    "0000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-29T11:32:19+00:00",
+  "domain": "brabant.nl",
+  "ldhName": "brabant.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1-04.azure-dns.com",
+    "ns2-04.azure-dns.net",
+    "ns3-04.azure-dns.org",
+    "ns4-04.azure-dns.info"
+  ],
+  "entities": [
+    "PRO007026-PRONB",
+    "EDG000683-PRONB",
+    "PRO007026-PRONB",
+    "0000"
+  ]
+}
