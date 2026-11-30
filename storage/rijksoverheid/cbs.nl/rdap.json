@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-30T12:56:08+00:00",
+  "domain": "cbs.nl",
+  "ldhName": "cbs.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "cbs01.dns.internl.net",
+    "dnsa3.cbs.nl",
+    "dnsa4.cbs.nl"
+  ],
+  "entities": [
+    "INT083293-OPENP",
+    "INT083293-OPENP",
+    "CEN014141-OPENP",
+    "0000"
+  ]
+}

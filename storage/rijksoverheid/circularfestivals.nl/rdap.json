@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-30T13:02:34+00:00",
+  "domain": "circularfestivals.nl",
+  "ldhName": "circularfestivals.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.cloud86.nl",
+    "ns2.cloud86.nl",
+    "ns3.cloud86.eu"
+  ],
+  "entities": [
+    "BUO001153-OPENP",
+    "BUO001152-OPENP",
+    "BUO001153-OPENP",
+    "0000"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-11-30T13:02:28+00:00",
+  "domain": "circularandfairictpact.com",
+  "ldhName": "CIRCULARANDFAIRICTPACT.COM",
+  "status": [
+    "client transfer prohibited"
+  ],
+  "nameservers": [
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
+  ],
+  "entities": [
+    "1647"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-30T13:04:13+00:00",
+  "domain": "co2emissiefactoren.nl",
+  "ldhName": "co2emissiefactoren.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.premiumdns.zone",
+    "ns2.premiumdns.zone"
+  ],
+  "entities": [
+    "DRV002262-FIRST",
+    "DRV002262-FIRST",
+    "STN012736-FIRST",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

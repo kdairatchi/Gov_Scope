@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-11-30T13:00:43+00:00",
+  "domain": "cip-overheid.nl",
+  "ldhName": "cip-overheid.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.kpn.net",
+    "ns11.kpn.net"
+  ],
+  "entities": [
+    "ADM050280-KPN00",
+    "UIT011068-KPN00",
+    "TEC025955-KPN00",
+    "0000"
+  ]
+}

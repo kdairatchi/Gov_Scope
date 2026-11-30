@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-30T12:59:59+00:00",
+  "domain": "cggp.nl",
+  "ldhName": "cggp.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns2.belastingdienst.nl",
+    "ns3.belastingdienst.nl",
+    "ns4.belastingdienst.nl"
+  ],
+  "entities": [
+    "LOV000355-BLICT",
+    "PET009912-BLICT",
+    "BEL010416-BLICT",
+    "0000"
+  ]
+}
