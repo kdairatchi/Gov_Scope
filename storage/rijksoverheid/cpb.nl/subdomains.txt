@@ -7,6 +7,7 @@ cpb-mail-l02p.cpb.nl
 cpb-xtweb-l01p.cpb.nl
 cpb.nl
 download.mail.cpb.nl
+dwo-test.cpb.nl
 dwo.cpb.nl
 externemail.cpb.nl
 externemail01.cpb.nl
@@ -15,6 +16,10 @@ externemail03.cpb.nl
 externemail04.cpb.nl
 fed.cpb.nl
 fs.cpb.nl
+link.pr.cpb.nl
 m365.cpb.nl
 mail.cpb.nl
+ns1.cpb.nl
+ns2.cpb.nl
+smtp.cpb.nl
 www.cpb.nl

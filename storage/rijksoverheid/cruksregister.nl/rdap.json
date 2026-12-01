@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-01T20:28:30+00:00",
+  "domain": "cruksregister.nl",
+  "ldhName": "cruksregister.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "anna.ns.cloudflare.com",
+    "dom.ns.cloudflare.com"
+  ],
+  "entities": [
+    "RIJ038642-RIJKS",
+    "DIE037765-RIJKS",
+    "DIE037765-RIJKS",
+    "0000"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-01T20:26:55+00:00",
+  "domain": "courtmh17.com",
+  "ldhName": "COURTMH17.COM",
+  "status": [
+    "pending transfer"
+  ],
+  "nameservers": [
+    "a1-21.akam.net",
+    "a22-64.akam.net",
+    "a26-67.akam.net",
+    "a3-67.akam.net",
+    "a6-67.akam.net",
+    "a9-65.akam.net"
+  ],
+  "entities": [
+    "1647"
+  ]
+}
