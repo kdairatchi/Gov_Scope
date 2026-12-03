@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-12-03T01:55:33+00:00",
+  "domain": "efeat.org",
+  "ldhName": "efeat.org",
+  "status": [
+    "client transfer prohibited"
+  ],
+  "nameservers": [
+    "ns1.ssc-campus.nl",
+    "ns1.w-e-r-k.nl",
+    "ns2.ssc-campus.nl",
+    "ns2.w-e-r-k.nl"
+  ],
+  "entities": [
+    "1464"
+  ]
+}

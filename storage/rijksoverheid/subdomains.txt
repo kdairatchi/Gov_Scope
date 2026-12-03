@@ -2991,6 +2991,10 @@ app-preprod2.digid.nl
 app-t1.digid.nl
 app-t2.digid.nl
 app.digid.nl
+awxa1.ost.digid.nl
+awxa2.ost.digid.nl
+awxp1.ost.digid.nl
+awxp2.ost.digid.nl
 balie-a1.digid.nl
 balie-a2.digid.nl
 balie-a3.digid.nl
@@ -3086,6 +3090,7 @@ msc-a2.digid.nl
 msc-a3.digid.nl
 msc-a4.digid.nl
 msc-a5.digid.nl
+msc-a6.digid.nl
 msc-o1.digid.nl
 msc-preprod1.digid.nl
 msc-preprod2.digid.nl
@@ -3108,6 +3113,7 @@ ob.otcp.machtigen.digid.nl
 ontwikkel.machtigen.digid.nl
 ost.digid.nl
 otcp.machtigen.digid.nl
+pages.ost.digid.nl
 pp.api.machtigen.digid.nl
 pp.balieportaal.digid.nl
 pp.helpdesk.machtigen.digid.nl
@@ -3185,6 +3191,7 @@ metrics.digitalenoordzee.nl
 spx-oec.digitalenoordzee.nl
 www.digitalenoordzee.nl
 accept.digitaleoverheid.nl
+autodiscover.digitaleoverheid.nl
 digitaleoverheid.nl
 magazine-en.digitaleoverheid.nl
 magazine-nl.digitaleoverheid.nl
@@ -3333,6 +3340,7 @@ test.gds.dopingautoriteit.nl
 toets.dopingautoriteit.nl
 www.dopingautoriteit.nl
 dopingwaaier.nl
+stage.dopingwaaier.nl
 www.dopingwaaier.nl
 acc.douane.nl
 adobe-analytics-dc.douane.nl
@@ -3377,6 +3385,8 @@ www.draaiboekpsie.nl
 cms.dsta.nl
 dsta.nl
 english.dsta.nl
+ftp.dsta.nl
+live.dsta.nl
 mail01.dsta.nl
 www.dsta.nl
 dualusequickscan.nl
@@ -3452,6 +3462,7 @@ uag.duo.nl
 uno.duo.nl
 veiligbron.duo.nl
 veiligbron.scha.duo.nl
+vpn.duo.nl
 vt-apps.duo.nl
 vt-digidzakelijk.duo.nl
 vt-digikoppeling1.duo.nl
@@ -3523,6 +3534,7 @@ preview.dynamo-hia.eu
 www.dynamo-hia.eu
 acc.e-akkoord.nl
 e-akkoord.nl
+staging.e-akkoord.nl
 www.e-akkoord.nl
 e-cert.nl
 staging.e-cert.nl

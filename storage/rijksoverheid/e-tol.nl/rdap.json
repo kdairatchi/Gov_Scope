@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-03T01:54:31+00:00",
+  "domain": "e-tol.nl",
+  "ldhName": "e-tol.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns10.rdw.nl",
+    "ns7.rdw.nl",
+    "ns8.rdw.nl",
+    "ns9.rdw.nl"
+  ],
+  "entities": [
+    "RIJ003715-RDWNL",
+    "DOM134011-RDWNL",
+    "DOM134011-RDWNL",
+    "0000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-03T01:41:12+00:00",
+  "domain": "digitaleoverheid.nl",
+  "ldhName": "digitaleoverheid.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns-1347.awsdns-40.org",
+    "ns-135.awsdns-16.com",
+    "ns-1554.awsdns-02.co.uk",
+    "ns-627.awsdns-14.net"
+  ],
+  "entities": [
+    "DIE020959-RIJKS",
+    "RIJ031105-RIJKS",
+    "DIE020959-RIJKS",
+    "0000"
+  ]
+}

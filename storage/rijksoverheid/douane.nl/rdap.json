@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-03T01:47:10+00:00",
+  "domain": "douane.nl",
+  "ldhName": "douane.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns2.belastingdienst.nl",
+    "ns3.belastingdienst.nl",
+    "ns4.belastingdienst.nl"
+  ],
+  "entities": [
+    "PET009912-BLICT",
+    "BEL010416-BLICT",
+    "LOV000355-BLICT",
+    "0000"
+  ]
+}
