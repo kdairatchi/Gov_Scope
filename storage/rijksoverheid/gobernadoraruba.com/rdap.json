@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-12-05T12:00:21+00:00",
+  "domain": "gobernadoraruba.com",
+  "ldhName": "GOBERNADORARUBA.COM",
+  "status": [
+    "client transfer prohibited"
+  ],
+  "nameservers": [
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
+  ],
+  "entities": [
+    "1647"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-12-05T11:58:03+00:00",
+  "domain": "gezondekinderopvang.nl",
+  "ldhName": "gezondekinderopvang.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns-cloud-c1.googledomains.com",
+    "ns-cloud-c2.googledomains.com",
+    "ns-cloud-c3.googledomains.com",
+    "ns-cloud-c4.googledomains.com"
+  ],
+  "entities": [
+    "STI281515-OPENP",
+    "CON053480-OPENP",
+    "STI281515-OPENP",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

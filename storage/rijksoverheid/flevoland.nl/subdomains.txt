@@ -1,7 +1,9 @@
 acc.flevoland.nl
 adfs.flevoland.nl
+algoritmeregister.ai.flevoland.nl
 appvarenflevoland.flevoland.nl
 autodiscover.flevoland.nl
+avdsessionmanager.cloud.flevoland.nl
 begroting2019.flevoland.nl
 begroting2020.flevoland.nl
 bezoekersdata.flevoland.nl
@@ -27,6 +29,10 @@ exchange.flevoland.nl
 felix-preproductie.flevoland.nl
 felix.flevoland.nl
 flair-demo.flevoland.nl
+flair-dev-schrwzr.ai.flevoland.nl
+flair-dev.ai.flevoland.nl
+flair-dev.internal.flevoland.nl
+flair.internal.flevoland.nl
 flevoland.nl
 formulieren.flevoland.nl
 ftps.flevoland.nl
@@ -60,6 +66,7 @@ mdm.flevoland.nl
 meepraten.flevoland.nl
 mgt.flevoland.nl
 monitorwonen.flevoland.nl
+n8n-dev-schrwzr.ai.flevoland.nl
 natuurbeheerplan.flevoland.nl
 nhr.flevoland.nl
 nnn.flevoland.nl
@@ -77,6 +84,7 @@ pushmail.flevoland.nl
 qmanage.flevoland.nl
 regiotaxi.flevoland.nl
 remote.flevoland.nl
+res.flevoland.nl
 rwbg.flevoland.nl
 schouw.flevoland.nl
 smartmobility.flevoland.nl
@@ -90,6 +98,7 @@ testmdm.flevoland.nl
 testmonitorwonen.flevoland.nl
 testtunnelmdm.flevoland.nl
 tunnelmdm.flevoland.nl
+uat.flevoland.nl
 uwork.flevoland.nl
 uworktest.flevoland.nl
 veiligmailen.flevoland.nl

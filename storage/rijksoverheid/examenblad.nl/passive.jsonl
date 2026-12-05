@@ -1,3 +1,13 @@
 {"host": "mijn.examenblad.nl", "source": "commoncrawl", "first_seen": "2026-12-04T04:04:44+00:00", "last_seen": "2026-12-04T04:04:44+00:00"}
-{"host": "www.examenblad.nl", "source": "commoncrawl", "first_seen": "2026-12-04T04:04:44+00:00", "last_seen": "2026-12-04T04:04:44+00:00"}
-{"host": "www.examenblad.nl", "source": "urlscan", "first_seen": "2026-12-04T04:04:44+00:00", "last_seen": "2026-12-04T04:04:44+00:00"}
+{"host": "mijn.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "nieuw.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "nieuwsbrief.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "piwik.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "piwik2.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "static.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "syllabi.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "www.examenblad.nl", "source": "commoncrawl", "first_seen": "2026-12-04T04:04:44+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "www.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "www.examenblad.nl", "source": "urlscan", "first_seen": "2026-12-04T04:04:44+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "www.nieuwsbrief.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
+{"host": "www.piwik.examenblad.nl", "source": "crtsh", "first_seen": "2026-12-05T11:47:37+00:00", "last_seen": "2026-12-05T11:47:37+00:00"}
