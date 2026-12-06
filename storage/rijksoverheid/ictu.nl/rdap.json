@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-06T11:25:55+00:00",
+  "domain": "ictu.nl",
+  "ldhName": "ictu.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.thednscompany.com",
+    "ns2.thednscompany.com",
+    "ns3.thednscompany.com"
+  ],
+  "entities": [
+    "STI213472-SATSE",
+    "STI213474-SATSE",
+    "STI213473-SATSE",
+    "0000"
+  ]
+}

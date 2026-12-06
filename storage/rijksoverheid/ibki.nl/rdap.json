@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-06T11:25:39+00:00",
+  "domain": "ibki.nl",
+  "ldhName": "ibki.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "isaac.ns.cloudflare.com",
+    "olga.ns.cloudflare.com"
+  ],
+  "entities": [
+    "IBK000110-MIJNW",
+    "IBK000110-MIJNW",
+    "IBK000110-MIJNW",
+    "0000"
+  ]
+}

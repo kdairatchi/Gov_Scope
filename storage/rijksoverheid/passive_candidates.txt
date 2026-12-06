@@ -161,6 +161,7 @@ a-www.werkenbijdeeu.nl
 aa.politieacademie.nl
 aangifte-acc.politie.nl
 aangifte.politie.nl
+aanmelden.gratisvog.nl
 abibzk.rijkscloud.nl
 abonneren.rijksoverheid.nl
 abonnerenmedia.rijksoverheid.nl
@@ -299,6 +300,7 @@ accbopzuit.rvr.org
 accdws.politie.nl
 accept.beeldkompas.nl
 accept.nldigitalgovernment.nl
+accept2.control.ictu.nl
 acceptatie-bmm2016.rijkswaterstaat.nl
 acceptatie-cloud.tenderned.nl
 acceptatie-nieuw.bidbook.eu
@@ -398,6 +400,7 @@ acceptatie2.vos.intranet.rijkswaterstaat.nl
 acceptatiie.ketenpartner.hulpmiddelen.farmatec.nl
 access.om.nl
 access.rijksrecherche.nl
+accounts.atabase.gratisvog.nl
 accp-dol.stopheling.nl
 accp-dor.stopheling.nl
 accp-dorbeheer.stopheling.nl
@@ -574,6 +577,7 @@ auth-edu.mijnoctrooi.mypage.rvo.nl
 auth-iam.mijnoctrooi.mypage.rvo.nl
 auth-preprod-iam.mijnoctrooi.mypage.rvo.nl
 auth-preprod.mijnoctrooi.mypage.rvo.nl
+auth.atabase.gratisvog.nl
 auth.developer.overheid.nl
 auth.jitsi.rijkscloud.nl
 auth.mijnoctrooi.mypage.rvo.nl
@@ -636,6 +640,7 @@ bedrijventeller.kvk.nl
 beeldarchief.rijkswaterstaat.nl
 beeldbank.cultureelerfgoed.nl
 beeldbank.rijkswaterstaat.nl
+begrippen.hdsr.nl
 behandel.hulpmiddelen.farmatec.nl
 beheer-acc.energiebesparingsverkenner.rvo.nl
 beheer-acc1.energiebesparingsverkenner.rvo.nl
@@ -760,6 +765,7 @@ chat.kcwj.nl
 chat.politie.nl
 chat.rijkscloud.nl
 chat.tst.rijkscloud.nl
+chatbot.helpdesk-efactureren.nl
 chatee.ix.rijkscloud.nl
 chatgpt-a.pbl.nl
 chatgpt.pbl.nl
@@ -807,6 +813,7 @@ cmsintranet.svb.nl
 cmstst.farmacotherapeutischkompas.nl
 co.formulierdus-i.nl
 coldip.officielebekendmakingen.nl
+communityportal.hansken.org
 compliancetest.webservices.tenderned.nl
 conapp.acceptatie.politie.nl
 conapp.politie.nl
@@ -829,6 +836,7 @@ connect2-test.politie.nl
 connect2.politie.nl
 consignatiekas.rijksoverheid.nl
 consument.acm.nl
+contact.atabase.gratisvog.nl
 contactformulier.onderwijsinspectie.nl
 coronadashboard.rijksoverheid.nl
 corporate.intranet.rijkswaterstaat.nl
@@ -996,6 +1004,7 @@ dor.stopheling.nl
 dorbeheer.stopheling.nl
 douane.sitearchief.nl
 downloaddomain.svb.nl
+downloads.hansken.org
 downloads.persberichten.rijksoverheid.nl
 downloads.rijkswaterstaatdata.nl
 duediligencetraining.mvotools.nl
@@ -1054,6 +1063,7 @@ egdi-s-a.rvo.nl
 egdi-s-b.rvo.nl
 egeo.rvo.nl
 elasticsearch.sd-infra.di.huc.knaw.nl
+elearning.handreikingalcoholwet.nl
 elearning.naarnederland.nl
 elo.oidji.nl
 eloket.aaenmaas.nl
@@ -1349,6 +1359,7 @@ gitlab.sander.develop.rijkscloud.nl
 gitlab.secondary.rijkscloud.nl
 gitlab.test.rijkscloud.nl
 gitlabee.ix.rijkscloud.nl
+globioweb.globio.info
 gm-extern.politie.nl
 gm.politie.nl
 gmg301.rijkswaterstaat.nl
@@ -1549,6 +1560,7 @@ k.origin.coronadashboard.rijksoverheid.nl
 k.staging.origin.coronadashboard.rijksoverheid.nl
 kandidaat.werkenbijdefensie.nl
 kennis.cultureelerfgoed.nl
+kennis.hdsr.nl
 kennisbank-a.politieacademie.nl
 kennisbank-api-a.politieacademie.nl
 kennisbank-api-az-a.politieacademie.nl
@@ -2313,6 +2325,7 @@ portalnaan.entreepgb.svb.nl
 portalonte.entreepgb.svb.nl
 portaltepr.entreepgb.svb.nl
 portaltest.entreepgb.svb.nl
+postbus.hogeraad.nl
 postergenerator.eentegeneenzaamheid.nl
 pra.svb.nl
 prd.bvid.politie.nl
@@ -3056,12 +3069,14 @@ test.bezoekerscentrum.rijkswaterstaat.nl
 test.bidbook.eu
 test.botova.rijkswaterstaat.nl
 test.connectie.esb.rijkswaterstaat.nl
+test.control.ictu.nl
 test.coronadashboard.rijksoverheid.nl
 test.esb.intranet.rijkswaterstaat.nl
 test.esb.rijkswaterstaat.nl
 test.fmis.intranet.rijkswaterstaat.nl
 test.g3-ev.pkioverheid.nl
 test.gui.datascience.rijkscloud.nl
+test.handelingenbank.info
 test.helloworld1.rijkswaterstaat.nl
 test.helloworld2.rijkswaterstaat.nl
 test.hulpmiddelen.farmatec.nl
@@ -3141,6 +3156,7 @@ topdesk.rijkswaterstaat.nl
 topdesktest.rijkswaterstaat.nl
 trade-acc.rvo.nl
 trade.rvo.nl
+training.hansken.org
 transfer.ofgv.nl
 transferium-db.politie.nl
 transferium-oh.politie.nl
@@ -3771,10 +3787,14 @@ www.getij.rijkswaterstaat.nl
 www.gevaarlijkestoffen.zelfinspectie.nl
 www.gezondekinderopvang.nl
 www.gezondeleefomgeving.nl
+www.gezondheidsraad.nl
+www.ggo-vergunningverlening.nl
+www.gipdatabank.nl
 www.git.intranet.rijkswaterstaat.nl
 www.git.parlement.nl
 www.git.rijkswaterstaat.nl
 www.globalhealthhub.nl
+www.globio.info
 www.gmg301.rijkswaterstaat.nl
 www.gobernadoraruba.com
 www.gobernadorkorsou.com
@@ -3783,14 +3803,27 @@ www.gobiernudireino.nl
 www.gouverneuraruba.com
 www.gouverneurcuracao.com
 www.government.nl
+www.gratisvog.nl
+www.groeiennaarmorgen.nl
 www.gw.rijksoverheid.nl
+www.handreikingalcoholwet.nl
+www.hansken.nl
+www.hdsr.nl
 www.helloworld1.rijkswaterstaat.nl
 www.helloworld2.rijkswaterstaat.nl
+www.helpdesk-efactureren.nl
+www.herkomstgezocht.nl
+www.hetcak.nl
+www.higherlevel.nl
 www.hld.rijkswaterstaat.nl
+www.hogeraad.nl
+www.hogeraadvanadel.nl
+www.huisvoorklokkenluiders.nl
 www.iam.intranet.rijkswaterstaat.nl
 www.iam.rijkswaterstaat.nl
 www.ibeno.rijkswaterstaat.nl
 www.icalk.rijkswaterstaat.nl
+www.ictu.nl
 www.infographics.rvo.nl
 www.informatiehuis.rvo.nl
 www.informatiescherm-acc.slimwatermanagement.nl
@@ -4426,6 +4459,7 @@ yenlo.meldloket.postedworkers.nl
 youpp-t.svb.nl
 zaaksteem-acc.rijkswaterstaat.nl
 zaaksysteem-acc.rijkswaterstaat.nl
+zaaksysteem.hdsr.nl
 zaaksysteem.rijkswaterstaat.nl
 zakelijk.rdw.nl
 zeden-a.politieacademie.nl
@@ -4438,6 +4472,7 @@ zmail.pns.nl
 zoek.officielebekendmakingen.nl
 zoeken.bigregister.nl
 zoeken.diergeneeskunderegister.nl
+zoeken.gratisvog.nl
 zoeken.werkenaanonspensioen.nl
 zoeken.zorgaanbiedersportaal.nl
 zorgenwerknetwerk.arboportaal.nl

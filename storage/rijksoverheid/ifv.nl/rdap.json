@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-06T11:26:06+00:00",
+  "domain": "ifv.nl",
+  "ldhName": "ifv.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.dnstools.nl",
+    "ns2.dnstools.nl"
+  ],
+  "entities": [
+    "NED032534-EASHO",
+    "NED032534-EASHO",
+    "NED032534-EASHO",
+    "0000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-06T11:25:17+00:00",
+  "domain": "huisvoorklokkenluiders.nl",
+  "ldhName": "huisvoorklokkenluiders.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
+  ],
+  "entities": [
+    "DIE020959-RIJKS",
+    "DIE020959-RIJKS",
+    "RIJ031105-RIJKS",
+    "0000"
+  ]
+}

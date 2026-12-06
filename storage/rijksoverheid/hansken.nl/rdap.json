@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-06T11:23:20+00:00",
+  "domain": "hansken.nl",
+  "ldhName": "hansken.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
+  ],
+  "entities": [
+    "RIJ038642-RIJKS",
+    "DIE037765-RIJKS",
+    "DIE037765-RIJKS",
+    "0000"
+  ]
+}

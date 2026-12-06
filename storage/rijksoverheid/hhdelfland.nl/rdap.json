@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-06T11:24:23+00:00",
+  "domain": "hhdelfland.nl",
+  "ldhName": "hhdelfland.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.dnszones.eu",
+    "ns2.dnszones.nl",
+    "ns3.dnszones.be"
+  ],
+  "entities": [
+    "NEX007479-OPENP",
+    "HOD002754-OPENP",
+    "HOD002754-OPENP",
+    "0000"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-06T11:23:07+00:00",
+  "domain": "handreikingalcoholwet.nl",
+  "ldhName": "handreikingalcoholwet.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "nsauth1.bit.nl",
+    "nsauth2.bit.nl",
+    "nsauth3.bitnl.eu"
+  ],
+  "entities": [
+    "TRI008946-BIT00",
+    "AFD000147-BIT00",
+    "TRI008946-BIT00",
+    "0000"
+  ]
+}

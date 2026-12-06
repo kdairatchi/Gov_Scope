@@ -12,6 +12,7 @@ downloads.hansken.org
 elasticsearch.dfaas.hansken.org
 elasticsearch.inzage.hansken.org
 elasticsearch.learning.hansken.org
+experimental-registry.hansken.org
 extraction.dfaas.hansken.org
 extraction.inzage.hansken.org
 extraction.learning.hansken.org
@@ -21,6 +22,7 @@ keycloak.dfaas.hansken.org
 keycloak.inzage.hansken.org
 keycloak.learning.hansken.org
 law-enforcement.container.hansken.org
+ldap-rest-api.inzage.hansken.org
 lea-registry.hansken.org
 learning.hansken.org
 phpldapadmin.dfaas.hansken.org

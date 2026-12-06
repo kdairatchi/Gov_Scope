@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-06T11:22:48+00:00",
+  "domain": "grensinfo.nl",
+  "ldhName": "grensinfo.nl",
+  "status": [
+    "active"
+  ],
+  "nameservers": [
+    "ns1.argewebhosting.eu",
+    "ns2.argewebhosting.com",
+    "ns3.argewebhosting.nl"
+  ],
+  "entities": [
+    "SOC003669-FIRST",
+    "HEE006083-FIRST",
+    "SOC003669-FIRST",
+    "0000",
+    "REDACTED-BY-SIDN"
+  ]
+}

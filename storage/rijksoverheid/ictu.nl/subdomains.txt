@@ -4,9 +4,12 @@ accept.control.ictu.nl
 accept.github-push.ictu.nl
 accept.web.ictu.nl
 accept.web.nmp.ictu.nl
+accept2.control.ictu.nl
+accept2.web.ictu.nl
 acceptatie.ictu.nl
 afas.ictu.nl
 autodiscover.ictu.nl
+clicks.ictu.nl
 enterpriseregistration.ictu.nl
 hybrid.ictu.nl
 ictu.nl
@@ -26,6 +29,8 @@ prod.control.ictu.nl
 prod.github-push.ictu.nl
 prod.web.ictu.nl
 prod.web.nmp.ictu.nl
+prod2.control.ictu.nl
+prod2.web.ictu.nl
 pwreset.ictu.nl
 redirect.ictu.nl
 securefiletransfer.ictu.nl
@@ -38,9 +43,12 @@ test.github-push.ictu.nl
 test.ictu.nl
 test.web.ictu.nl
 test.web.nmp.ictu.nl
+test2.control.ictu.nl
+test2.web.ictu.nl
 topdesk.ictu.nl
 vpn.ictu.nl
 vpn.web.ictu.nl
+vpn2.web.ictu.nl
 webmail.ictu.nl
 www.ictu.nl
 yammer.ictu.nl
