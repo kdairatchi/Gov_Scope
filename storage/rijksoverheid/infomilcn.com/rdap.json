@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-12-07T12:39:18+00:00",
+  "domain": "infomilcn.com",
+  "ldhName": "INFOMILCN.COM",
+  "status": [
+    "client transfer prohibited"
+  ],
+  "nameservers": [
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
+  ],
+  "entities": [
+    "1647"
+  ]
+}

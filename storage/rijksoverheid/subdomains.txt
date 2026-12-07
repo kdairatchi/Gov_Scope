@@ -4614,6 +4614,7 @@ www.examinator.ibki.nl
 www.ibki.nl
 www.opleider.ibki.nl
 www.rdw.seb.ibki.nl
+www.regelgeving.ibki.nl
 www.seb.ibki.nl
 www.werkgever.ibki.nl
 acc.icov.nl
@@ -4763,6 +4764,7 @@ acc.data.ilent.nl
 acc.e-loket.ilent.nl
 acceptatie.wio.ilent.nl
 acceptatie.wioservice.ilent.nl
+ap.ilent.nl
 api-acc.resources.ilent.nl
 api-auth.ilent.nl
 api.ilent.nl
@@ -4776,6 +4778,8 @@ e-loket.ilent.nl
 easyrules.ilent.nl
 empic.ilent.nl
 english.ilent.nl
+ftp.ilent.nl
+gateway.ilent.nl
 ilent.nl
 inspecteur.ilent.nl
 itp-acc.ilent.nl
@@ -4810,6 +4814,7 @@ www.inburgeren.nl
 academie.ind.nl
 acc.download.ind.nl
 acc.login.ind.nl
+acceptatie.ind.nl
 advocaten.ind.nl
 beheer.chat.ind.nl
 chat.ind.nl
@@ -4831,6 +4836,7 @@ oap.ind.nl
 portal.ind.nl
 public.portal.ind.nl
 statistics.ind.nl
+test.ind.nl
 tmp.oap.ind.nl
 www.academie.ind.nl
 www.ind.nl
@@ -4848,9 +4854,11 @@ magazines.informatiehuishouding.nl
 www.informatiehuishouding.nl
 autodiscover.informatiehuismarien.nl
 informatiehuismarien.nl
+staging.informatiehuismarien.nl
 www.informatiehuismarien.nl
 informatiepuntdigitaleoverheid.nl
 www.informatiepuntdigitaleoverheid.nl
+e.innova58.nl
 innova58.nl
 www.innova58.nl
 inspectie-checklist.nl

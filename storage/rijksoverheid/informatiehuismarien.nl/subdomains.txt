@@ -1,3 +1,4 @@
 autodiscover.informatiehuismarien.nl
 informatiehuismarien.nl
+staging.informatiehuismarien.nl
 www.informatiehuismarien.nl
