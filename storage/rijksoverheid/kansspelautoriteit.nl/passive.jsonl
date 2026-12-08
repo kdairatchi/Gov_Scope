@@ -26,6 +26,7 @@
 {"host": "cruks-acc.kansspelautoriteit.nl", "source": "crtsh", "first_seen": "2026-11-09T10:56:30+00:00", "last_seen": "2026-11-09T10:56:30+00:00"}
 {"host": "cruks-test.kansspelautoriteit.nl", "source": "crtsh", "first_seen": "2026-11-09T10:56:30+00:00", "last_seen": "2026-11-09T10:56:30+00:00"}
 {"host": "cruks.kansspelautoriteit.nl", "source": "crtsh", "first_seen": "2026-11-09T10:56:30+00:00", "last_seen": "2026-11-09T10:56:30+00:00"}
+{"host": "file.kansspelautoriteit.nl", "source": "commoncrawl", "first_seen": "2026-12-08T14:17:50+00:00", "last_seen": "2026-12-08T14:17:50+00:00"}
 {"host": "file.kansspelautoriteit.nl", "source": "crtsh", "first_seen": "2026-11-09T10:56:30+00:00", "last_seen": "2026-11-09T10:56:30+00:00"}
 {"host": "formulieren.kansspelautoriteit.nl", "source": "crtsh", "first_seen": "2026-11-09T10:56:30+00:00", "last_seen": "2026-11-09T10:56:30+00:00"}
 {"host": "intranet.kansspelautoriteit.nl", "source": "crtsh", "first_seen": "2026-11-09T10:56:30+00:00", "last_seen": "2026-11-09T10:56:30+00:00"}

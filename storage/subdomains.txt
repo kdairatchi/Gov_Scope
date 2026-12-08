@@ -4958,8 +4958,10 @@ adressering.test.gf.irealisatie.nl
 adressering.test2.gf.irealisatie.nl
 api-minfin.acc.woo.irealisatie.nl
 api-minfin.test.woo.irealisatie.nl
+api-minienw.acc.woo.irealisatie.nl
 api-minocw.acc.woo.irealisatie.nl
 api-minocw.test.woo.irealisatie.nl
+api-minszw.acc.woo.irealisatie.nl
 api-minvws.acc.woo.irealisatie.nl
 api-minvws.test.woo.irealisatie.nl
 api.acc.woo.irealisatie.nl
@@ -4967,10 +4969,12 @@ api.test.woo.irealisatie.nl
 api.woo.irealisatie.nl
 app-api.acc.mgo.irealisatie.nl
 app-api.test.mgo.irealisatie.nl
+balie-minezk.acc.woo.irealisatie.nl
 balie-minfin.acc.woo.irealisatie.nl
 balie-minfin.test.woo.irealisatie.nl
 balie-minocw.acc.woo.irealisatie.nl
 balie-minocw.test.woo.irealisatie.nl
+balie-minszw.acc.woo.irealisatie.nl
 balie-minvws.acc.woo.irealisatie.nl
 balie-minvws.test.woo.irealisatie.nl
 balie.acc.woo.irealisatie.nl
@@ -5136,8 +5140,10 @@ verifier-api.test.gf.irealisatie.nl
 viewer.test.zm.irealisatie.nl
 vpn.irealisatie.nl
 waltid-dev-wallet.test.gf.irealisatie.nl
+web-minbzk.acc.woo.irealisatie.nl
 web-minfin.acc.woo.irealisatie.nl
 web-minfin.test.woo.irealisatie.nl
+web-minienw.acc.woo.irealisatie.nl
 web-minocw.acc.woo.irealisatie.nl
 web-minocw.test.woo.irealisatie.nl
 web-minvws.acc.woo.irealisatie.nl
@@ -5152,6 +5158,9 @@ web.test.gf.irealisatie.nl
 web.test.mgo.irealisatie.nl
 web.test2.gf.irealisatie.nl
 webtooling.irealisatie.nl
+well-known.pseudoniemendienst.acc.gf.irealisatie.nl
+well-known.pseudoniemendienst.proeftuin.gf.irealisatie.nl
+well-known.pseudoniemendienst.test.gf.irealisatie.nl
 www.irealisatie.nl
 www.test.zm.irealisatie.nl
 yivi.proeftuin.uzi-online.irealisatie.nl
@@ -5268,6 +5277,7 @@ justis.nl
 mijn.justis.nl
 prod.intranet.justis.nl
 prod.justis.nl
+sdm.justis.nl
 test.intranet.justis.nl
 test.justis.nl
 test.naamswijziging.justis.nl
@@ -5293,6 +5303,7 @@ autodiscover.kabinetvandekoning.nl
 english.kabinetvandekoning.nl
 kabinetvandekoning.nl
 www.kabinetvandekoning.nl
+acc.kamerindeklas.nl
 kamerindeklas.nl
 www.kamerindeklas.nl
 kamervoordebinnenvisserij.nl

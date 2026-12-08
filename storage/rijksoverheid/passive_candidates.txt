@@ -985,6 +985,7 @@ diplomaregister.dfront.rijkscloud.nl
 directduidelijk.gebruikercentraal.nl
 diversiteitsplein.politiekeambtsdragers.nl
 dnac01.mgmtdwr.rijksoverheid.nl
+doc.istandaarden.nl
 docgen.pbl.nl
 docgen2.intranet.rijkswaterstaat.nl
 docs.acc.nldoc.nl
@@ -1453,6 +1454,7 @@ infographics.rvo.nl
 infoportal.rdi.nl
 informatie.rijksorganisatiebeveiligingenlogistiek.nl
 informatiehuis.rvo.nl
+informatiemodel.istandaarden.nl
 informatieproducten.duo.rijkscloud.nl
 informatiepuntkinderopvangtoeslag.rijksoverheid.nl
 informatiescherm-acc.slimwatermanagement.nl
@@ -1642,6 +1644,7 @@ leermiddelen-az.politieacademie.nl
 leermiddelen-t.politieacademie.nl
 leermiddelen.politieacademie.nl
 leeromgeving.om.nl
+leerplatform.it-academieoverheid.nl
 leerplein.svb.nl
 legacy.rijksdienstcn.com
 leidraad-acc.pbl.nl
@@ -1980,6 +1983,7 @@ mobile.rvr.org
 models.pbl.nl
 module-denkprofielen.slo.nl
 modules-talentontwikkeling.slo.nl
+modules.istandaarden.nl
 monitor.aerius.nl
 monitor.pbl.nl
 monitor.rijksoverheid.nl
@@ -2647,6 +2651,7 @@ remote2.svb.nl
 remotedesktop.svb.nl
 repo.ix.rijkscloud.nl
 repo2.ix.rijkscloud.nl
+repository.istandaarden.nl
 researcher.postcovidonderzoek.nl
 result.ix.rijkscloud.nl
 resultaten.nlarbeidsinspectie.nl
@@ -3373,6 +3378,7 @@ werken.belastingdienst.nl
 werken.douane.nl
 werkenbij.api.rijkswaterstaat.nl
 werkenbij.coa.nl
+werkenbij.justid.nl
 werkenbij.kvk.nl
 werkenbij.nipv.nl
 werkenbij.rijkswaterstaat.nl
@@ -3862,9 +3868,11 @@ www.intra.rvo.nl
 www.intra.rvr.org
 www.intranet.pbl.nl
 www.intranetvan.rvo.nl
+www.investeringsimpulsspv.nl
 www.iob-evaluatie.nl
 www.iprotect.intranet.rijkswaterstaat.nl
 www.isms.intranet.rijkswaterstaat.nl
+www.istandaarden.nl
 www.it-academieoverheid.nl
 www.iuc-noord.nl
 www.ivd.nl
@@ -3872,7 +3880,9 @@ www.ivisit.intranet.rijkswaterstaat.nl
 www.ix.rijkscloud.nl
 www.jaarverslag.raadvoorrechtsbijstand.org
 www.jenvacademie.nl
+www.jenvgegevens.nl
 www.jirafunctionapp.pbl.nl
+www.jonglereneten.nl
 www.justid.nl
 www.justis.nl
 www.justitieleictorganisatie.nl
