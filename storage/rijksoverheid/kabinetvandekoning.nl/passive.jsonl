@@ -9,6 +9,7 @@
 {"host": "a-opendata.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "a-www.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "acceptatie.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
+{"host": "english.kabinetvandekoning.nl", "source": "commoncrawl", "first_seen": "2026-12-09T16:00:26+00:00", "last_seen": "2026-12-09T16:00:26+00:00"}
 {"host": "english.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "feeds.english.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "feeds.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
@@ -18,5 +19,6 @@
 {"host": "magazinesintern.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "opendata.english.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "opendata.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
+{"host": "www.kabinetvandekoning.nl", "source": "commoncrawl", "first_seen": "2026-12-09T16:00:26+00:00", "last_seen": "2026-12-09T16:00:26+00:00"}
 {"host": "www.kabinetvandekoning.nl", "source": "crtsh", "first_seen": "2026-11-09T10:55:59+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}
 {"host": "www.kabinetvandekoning.nl", "source": "wayback", "first_seen": "2026-11-08T09:58:34+00:00", "last_seen": "2026-11-09T10:55:59+00:00"}

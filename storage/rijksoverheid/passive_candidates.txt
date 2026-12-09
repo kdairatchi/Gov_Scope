@@ -400,6 +400,7 @@ acceptatie2.vos.intranet.rijkswaterstaat.nl
 acceptatiie.ketenpartner.hulpmiddelen.farmatec.nl
 access.om.nl
 access.rijksrecherche.nl
+account.dans.knaw.nl
 accounts.atabase.gratisvog.nl
 accp-dol.stopheling.nl
 accp-dor.stopheling.nl
@@ -602,6 +603,7 @@ autodiscover.rvr.org
 autodiscover.slo.nl
 autodiscover.svb.nl
 autodiscover.webmail.politieacademie.nl
+autorisatieportaal.test.kvk.nl
 autorization.entreepgb.svb.nl
 autorizationaccp.entreepgb.svb.nl
 autorizationaccp2.entreepgb.svb.nl
@@ -640,6 +642,7 @@ bedrijventeller.kvk.nl
 beeldarchief.rijkswaterstaat.nl
 beeldbank.cultureelerfgoed.nl
 beeldbank.rijkswaterstaat.nl
+beeldenbank.meertens.knaw.nl
 begrippen.hdsr.nl
 behandel.hulpmiddelen.farmatec.nl
 beheer-acc.energiebesparingsverkenner.rvo.nl
@@ -679,6 +682,7 @@ bgv.rijkswaterstaat.nl
 bh-integratie.inspectieview.nl
 bi-test.politie.nl
 bijna.pianoo.nl
+bioinf.nioo.knaw.nl
 bisnis.intranet.rijkswaterstaat.nl
 bitbucket.loket.om.nl
 bitbucket.politie.nl
@@ -771,6 +775,7 @@ chatgpt-a.pbl.nl
 chatgpt.pbl.nl
 chef.rijkscloud.nl
 ciam.rvo.nl
+click.email.kvk.nl
 clientcert-acc.rvo.nl
 clientcert-test.rvo.nl
 clientcert.rvo.nl
@@ -781,6 +786,7 @@ cms-ac.farmacotherapeutischkompas.nl
 cms-acc.farmacotherapeutischkompas.nl
 cms-dev.farmacotherapeutischkompas.nl
 cms-extern.rvo.nl
+cms-origin.klimaatscenarios-data.knmi.nl
 cms-ow.farmacotherapeutischkompas.nl
 cms-p.farmacotherapeutischkompas.nl
 cms-ts.farmacotherapeutischkompas.nl
@@ -813,6 +819,8 @@ cmsintranet.svb.nl
 cmstst.farmacotherapeutischkompas.nl
 co.formulierdus-i.nl
 coldip.officielebekendmakingen.nl
+commissie.kolonialecollecties.nl
+committee.kolonialecollecties.nl
 communityportal.hansken.org
 compliancetest.webservices.tenderned.nl
 conapp.acceptatie.politie.nl
@@ -870,6 +878,7 @@ cv2hc.acc.pbl.nl
 d7.rvo.nl
 da.ofgv.nl
 dailin.rijksrecherche.nl
+dans.knaw.nl
 dashboard.analytics.ienw.rijkscloud.nl
 dashboard.digitoegankelijk.nl
 dashboards-at.dstrial-inspectieraad.rijkscloud.nl
@@ -894,6 +903,7 @@ data.pbl.nl
 data.politie.nl
 data.rijkswaterstaat.nl
 data.rvo.nl
+data.test.nioo.knaw.nl
 database.functiemix.nl
 datadrop.dev-datafabriek.ienw.rijkscloud.nl
 dataiku.abibzk.rijkscloud.nl
@@ -1009,6 +1019,7 @@ downloads.hansken.org
 downloads.persberichten.rijksoverheid.nl
 downloads.rijkswaterstaatdata.nl
 duediligencetraining.mvotools.nl
+dummy-signposting.labs.dans.knaw.nl
 dust-api-a.politieacademie.nl
 dust-api-t.politieacademie.nl
 dust-api.politieacademie.nl
@@ -1562,6 +1573,7 @@ jupyter.rws.rijkscloud.nl
 jupyter.shinyproxy.ix.rijkscloud.nl
 k.origin.coronadashboard.rijksoverheid.nl
 k.staging.origin.coronadashboard.rijksoverheid.nl
+kaartenbank.meertens.knaw.nl
 kandidaat.werkenbijdefensie.nl
 kennis.cultureelerfgoed.nl
 kennis.hdsr.nl
@@ -1894,6 +1906,7 @@ mdmsso.politieacademie.nl
 media.om.nl
 media.werkenbijdefensie.nl
 mediation.online.rvr.org
+meertens.knaw.nl
 meet.om.nl
 meet.rijkscloud.nl
 meet.rijksrecherche.nl
@@ -2530,6 +2543,7 @@ projecten.rijksvastgoedbedrijf.nl
 projecten.rvo.nl
 projects-acc.rvo.nl
 projects-tst.rvo.nl
+projects.knmi.nl
 projects.pages.ix.rijkscloud.nl
 projects.rvo.nl
 protide.rijkswaterstaat.nl
@@ -2879,6 +2893,7 @@ snippet.monovi.pbl.nl
 snippet.pbl.nl
 snippet.startanalyse.pbl.nl
 sociaalfonds.minienw.nl
+socialeveiligheid.knaw.nl
 sonar.ix.rijkscloud.nl
 sonar.rijksoverheid.nl
 sonarqube-infra-edu.efiling.mijnoctrooi.rvo.nl
@@ -3011,6 +3026,7 @@ sts.test.parlement.nl
 studiefinanciering.rijksdienstcn.com
 superset.demo.ix.rijkscloud.nl
 superset.dev.fib.ienw.rijkscloud.nl
+support.huc.knaw.nl
 survey.pbl.nl
 sv1702757.dwr.rijksoverheid.nl
 svbappa.svb.nl
@@ -3911,15 +3927,20 @@ www.klimaatadaptatienederland.nl
 www.knaw.nl
 www.knmi.nl
 www.knmiprojects.nl
+www.komveiligthuis.nl
 www.koninklijkhuis.nl
+www.koopoverheid.nl
 www.kosteneffectiviteitvanpreventie.nl
 www.kvk.nl
 www.landelijkcongresdoortrappen.nl
 www.landelijkeadviescommissieplaatsing.nl
 www.lap3.nl
 www.lavsinfo.nl
+www.lbio.nl
 www.lcnk.nl
+www.leefbaarenveilig.nl
 www.leefbaarometer.nl
+www.leer-rijk.nl
 www.leerenontwikkelplein.nl
 www.leerhuisinformatiehuishouding.nl
 www.leeromgeving.om.nl

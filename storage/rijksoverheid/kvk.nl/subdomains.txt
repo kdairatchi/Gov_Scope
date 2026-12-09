@@ -27,6 +27,7 @@ bedrijventeller.kvk.nl
 beheer.kvk.nl
 beheervpn.kvk.nl
 berichtenportaal.acp.kvk.nl
+blog.kvk.nl
 boris.acp.kvk.nl
 boris.kvk.nl
 bris.acp.kvk.nl
@@ -51,6 +52,7 @@ directchat.kvk.nl
 downloads.acp.kvk.nl
 downloads.kvk.nl
 e.kvk.nl
+email.kvk.nl
 enterpriseenrollment.kvk.nl
 enterpriseregistration.kvk.nl
 events.kvk.nl

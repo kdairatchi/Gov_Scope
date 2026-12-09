@@ -5510,6 +5510,7 @@ pleio.kiesraad.nl
 security.kandidaatstellen.kiesraad.nl
 sip.kiesraad.nl
 static.kiesraad.nl
+stembureauinstructie.kiesraad.nl
 www-old.kiesraad.nl
 www.kiesraad.nl
 kik-v.nl
@@ -5555,6 +5556,7 @@ access.huc.knaw.nl
 account.dans.knaw.nl
 account.knaw.nl
 achterdeschermen.huygens.knaw.nl
+act.easy.dans.knaw.nl
 act.gharvester-oai.dans.knaw.nl
 act.gharvester-wcp.dans.knaw.nl
 act.resolver.dans.knaw.nl
@@ -5568,6 +5570,7 @@ adminpure.knaw.nl
 adpqlikview.knaw.nl
 af.huygens.knaw.nl
 ai-similia.labs.dans.knaw.nl
+ai-tool-a.ib.knaw.nl
 ai-tool-a.test.ib.knaw.nl
 ai-tool-b.ib.knaw.nl
 ai-tool-b.test.ib.knaw.nl
@@ -5612,6 +5615,7 @@ athena.huygens.knaw.nl
 ats-intern.knaw.nl
 ats-test.knaw.nl
 ats.knaw.nl
+auth1.nioo.knaw.nl
 author-unknown.dev.huygens.knaw.nl
 auto-ako.bureau.knaw.nl
 autodiscover.bb.huc.knaw.nl
@@ -5662,6 +5666,7 @@ biland.huygens.knaw.nl
 bioinf-open-day.nioo.knaw.nl
 bioinf.nioo.knaw.nl
 bitwarden.knaw.nl
+blogs.dans.knaw.nl
 bnm-i.huygens.knaw.nl
 boedelbank.meertens.knaw.nl
 books.meertens.knaw.nl
@@ -5714,6 +5719,8 @@ communicatie.niod.knaw.nl
 correspondentie-bolland-en-cosijn.huygens.knaw.nl
 cpd.bureau.knaw.nl
 csflab.nin.knaw.nl
+cve.test.ib.knaw.nl
+cvss.test.ib.knaw.nl
 da.dans.knaw.nl
 dans.idp.knaw.nl
 dans.knaw.nl
@@ -5721,11 +5728,13 @@ darkarchive.dans.knaw.nl
 dashboard.dans.knaw.nl
 data.globalise.huygens.knaw.nl
 data.huygens.knaw.nl
+data.nioo.knaw.nl
 data.suriano.huygens.knaw.nl
 database.dutch-caribbean.huygens.knaw.nl
 dataciteminter.labs.dans.knaw.nl
 datalek.huc.knaw.nl
 dataminter.labs.dans.knaw.nl
+dataportal.nioo.knaw.nl
 dataset-search.resources.huygens.knaw.nl
 datavault.dans.knaw.nl
 dataverse-date-updater.labs.dans.knaw.nl
@@ -5774,6 +5783,7 @@ documentatie.di.huc.knaw.nl
 donation.wi.knaw.nl
 doncker.huygens.knaw.nl
 dp.meertens.knaw.nl
+drawio.test.ib.knaw.nl
 dss01.meertens.knaw.nl
 dss11.meertens.knaw.nl
 dswizard.test.nioo.knaw.nl
@@ -5801,6 +5811,7 @@ edepot-wiki.huygens.knaw.nl
 edisyn.meertens.knaw.nl
 edities.mvn.huygens.knaw.nl
 edition.suriano.huygens.knaw.nl
+eerste-vrouwen-gemeenteraad-1919-1923.huygens.knaw.nl
 elaborate-editions.huygens.knaw.nl
 elaborate.huygens.knaw.nl
 elastic-prd01.dans.knaw.nl
@@ -5830,6 +5841,7 @@ flow.labs.dans.knaw.nl
 fm61.meertens.knaw.nl
 fm62.meertens.knaw.nl
 fm63.dans.knaw.nl
+fm63.meertens.knaw.nl
 forms.dans.knaw.nl
 fortuyn.meertens.knaw.nl
 fotoarchief.bureau.knaw.nl
@@ -5942,6 +5954,7 @@ im.di.huc.knaw.nl
 images.huygens.knaw.nl
 imlc.huygens.knaw.nl
 impactandfiction.huygens.knaw.nl
+index.globalise.huygens.knaw.nl
 ineo-service.sd.di.huc.knaw.nl
 ineo.dev.huc.knaw.nl
 info.bedevaart.meertens.knaw.nl
@@ -5956,6 +5969,8 @@ intranet.knaw.nl
 intranet.nin.knaw.nl
 inventaris.huygens.knaw.nl
 isidore.sd.di.huc.knaw.nl
+israels.dev.huygens.knaw.nl
+itop.test.ib.knaw.nl
 ivanticsa01.knaw.nl
 ivanticsa31.knaw.nl
 ix.bureau.knaw.nl
@@ -6103,6 +6118,7 @@ maven.huygens.knaw.nl
 maximizer.rathenau.knaw.nl
 mcmnioocmg.nioo.knaw.nl
 mda.nioo.knaw.nl
+mechteldvangelre.dev.huygens.knaw.nl
 mechteldvangelre.huygens.knaw.nl
 medievalireland.huygens.knaw.nl
 meertens-router.meertens.knaw.nl
@@ -6209,6 +6225,7 @@ oorlogsdoc.knaw.nl
 openprojects.dans.knaw.nl
 opensciencemeeting2014.knaw.nl
 openskos.meertens.knaw.nl
+openvas.ib.knaw.nl
 openvas.test.ib.knaw.nl
 openwebui.test.ib.knaw.nl
 operas.huc.knaw.nl
@@ -6235,6 +6252,7 @@ packaging.labs.dans.knaw.nl
 pages.bioinf.nioo.knaw.nl
 pages.huc.knaw.nl
 pand29gbs.bureau.knaw.nl
+park.tt.di.huc.knaw.nl
 parsr.labs.dans.knaw.nl
 password.knaw.nl
 password51-iis.knaw.nl
@@ -6704,6 +6722,7 @@ translatin.huygens.knaw.nl
 travellingtexts.huygens.knaw.nl
 tss31.dans.knaw.nl
 tssrpm-iis.knaw.nl
+tt-panoptes.dev.huygens.knaw.nl
 tt.di.huc.knaw.nl
 ttv.dans.knaw.nl
 tus.labs.dans.knaw.nl
@@ -6749,6 +6768,7 @@ w22-htp.knaw.nl
 waf.prd01.dans.knaw.nl
 waleweinendekeye.huygens.knaw.nl
 wateropdekaart.nioo.knaw.nl
+wazuh-lb-01.knaw.nl
 wazuh.ib.knaw.nl
 web.huygens.knaw.nl
 web01.huygens.knaw.nl
@@ -6879,6 +6899,7 @@ analytics.dataplatform.knmi.nl
 anonymous.api.dataplatform.knmi.nl
 api.acc.spaceweather.knmi.nl
 api.dataplatform.knmi.nl
+api.dataverkenner.knmi.nl
 api.spaceweather.knmi.nl
 apl-ecaccess-acpt.knmi.nl
 apl-ecaccess-new.knmi.nl
@@ -7018,6 +7039,7 @@ webmail.knmi.nl
 wms-viewer.dataplatform.knmi.nl
 wow.knmi.nl
 www.daggegevens.knmi.nl
+www.dataverkenner.knmi.nl
 www.klimaatscenarios-data.knmi.nl
 www.knmi.nl
 english.knmidata.nl
@@ -7082,6 +7104,7 @@ bedrijventeller.kvk.nl
 beheer.kvk.nl
 beheervpn.kvk.nl
 berichtenportaal.acp.kvk.nl
+blog.kvk.nl
 boris.acp.kvk.nl
 boris.kvk.nl
 bris.acp.kvk.nl
@@ -7106,6 +7129,7 @@ directchat.kvk.nl
 downloads.acp.kvk.nl
 downloads.kvk.nl
 e.kvk.nl
+email.kvk.nl
 enterpriseenrollment.kvk.nl
 enterpriseregistration.kvk.nl
 events.kvk.nl
@@ -7244,6 +7268,7 @@ Lyncdiscover.lbio.nl
 av.lbio.nl
 dev.formulieren.lbio.nl
 dialin.lbio.nl
+ems.lbio.nl
 formulieren.lbio.nl
 ftps.lbio.nl
 lbio.nl
@@ -7254,6 +7279,7 @@ mijnoverheid.lbio.nl
 ontwikkeling.lbio.nl
 portaal.lbio.nl
 portal.lbio.nl
+remote.lbio.nl
 sfbwebext.lbio.nl
 sip.lbio.nl
 smtp.lbio.nl
@@ -7291,10 +7317,12 @@ acc.leeroverdeholocaust.nl
 cms.acc.leeroverdeholocaust.nl
 cms.leeroverdeholocaust.nl
 cms.tst.leeroverdeholocaust.nl
+forum.acc.leeroverdeholocaust.nl
 forum.tst.leeroverdeholocaust.nl
 leeroverdeholocaust.nl
 prd.leeroverdeholocaust.nl
 tst.leeroverdeholocaust.nl
+uploads.files.forum.acc.leeroverdeholocaust.nl
 uploads.files.forum.tst.leeroverdeholocaust.nl
 www.acc.leeroverdeholocaust.nl
 www.leeroverdeholocaust.nl

@@ -1,2 +1,12 @@
+{"host": "account.dans.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "beeldenbank.meertens.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "bioinf.nioo.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "dans.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "data.test.nioo.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "dummy-signposting.labs.dans.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
 {"host": "elasticsearch.sd-infra.di.huc.knaw.nl", "source": "urlscan", "first_seen": "2026-11-09T11:02:25+00:00", "last_seen": "2026-11-09T11:02:25+00:00"}
-{"host": "www.knaw.nl", "source": "urlscan", "first_seen": "2026-11-09T11:02:25+00:00", "last_seen": "2026-11-09T11:02:25+00:00"}
+{"host": "kaartenbank.meertens.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "meertens.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "socialeveiligheid.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "support.huc.knaw.nl", "source": "urlscan", "first_seen": "2026-12-09T16:03:46+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
+{"host": "www.knaw.nl", "source": "urlscan", "first_seen": "2026-11-09T11:02:25+00:00", "last_seen": "2026-12-09T16:03:46+00:00"}
