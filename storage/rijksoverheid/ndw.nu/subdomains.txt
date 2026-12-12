@@ -13,6 +13,7 @@ bereikbaarheid.staging.ndw.nu
 budgy.ndw.nu
 caas.ndw.nu
 cbm.ndw.nu
+clown.ndw.nu
 cms-info.ndw.nu
 codi.ndw.nu
 d2val.staging.ndw.nu
@@ -74,6 +75,7 @@ nls.staging.ndw.nu
 nt.ndw.nu
 ntm.ndw.nu
 ntm.staging.ndw.nu
+onetime.ndw.nu
 opendata-ref.ndw.nu
 opendata.ndw.nu
 panoramax.ndw.nu
