@@ -1,8 +1,9 @@
-{"host": "acc-dictu.cms.ncsc.nl", "source": "urlscan", "first_seen": "2026-11-12T10:54:39+00:00", "last_seen": "2026-12-12T17:52:05+00:00"}
-{"host": "acc-dictu.ncsc.nl", "source": "urlscan", "first_seen": "2026-11-12T10:54:39+00:00", "last_seen": "2026-12-12T17:52:05+00:00"}
-{"host": "csaf.data.security.acc.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-12T17:52:05+00:00"}
-{"host": "csaf.data.security.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-12T17:52:05+00:00"}
-{"host": "csaf.data.security.test.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-12T17:52:05+00:00"}
+{"host": "acc-dictu.cms.ncsc.nl", "source": "urlscan", "first_seen": "2026-11-12T10:54:39+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}
+{"host": "acc-dictu.ncsc.nl", "source": "urlscan", "first_seen": "2026-11-12T10:54:39+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}
+{"host": "csaf.data.security.acc.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}
+{"host": "csaf.data.security.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}
+{"host": "csaf.data.security.test.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}
 {"host": "test-dictu.cms.ncsc.nl", "source": "urlscan", "first_seen": "2026-11-12T10:54:39+00:00", "last_seen": "2026-11-13T10:40:17+00:00"}
 {"host": "test-dictu.ncsc.nl", "source": "urlscan", "first_seen": "2026-11-12T10:54:39+00:00", "last_seen": "2026-11-13T10:40:17+00:00"}
-{"host": "www.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-12T17:52:05+00:00"}
+{"host": "www.ncsc.nl", "source": "urlscan", "first_seen": "2026-12-12T17:52:05+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}
+{"host": "www.ncsc.nl", "source": "wayback", "first_seen": "2026-12-13T17:03:38+00:00", "last_seen": "2026-12-13T17:03:38+00:00"}

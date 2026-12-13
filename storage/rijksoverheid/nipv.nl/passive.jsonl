@@ -1,5 +1,10 @@
-{"host": "archief.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-11-13T10:47:51+00:00"}
-{"host": "kennisevents.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-11-13T10:47:51+00:00"}
-{"host": "kerncijfers.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-11-13T10:47:51+00:00"}
-{"host": "scenarioboeken.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-11-13T10:47:51+00:00"}
-{"host": "werkenbij.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-11-13T10:47:51+00:00"}
+{"host": "archief.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "kennisevents.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "kerncijfers.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "kleding.nipv.nl", "source": "commoncrawl", "first_seen": "2026-12-13T17:11:19+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "mijn.nipv.nl", "source": "commoncrawl", "first_seen": "2026-12-13T17:11:19+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "scenarioboeken.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "servicedesk.jira.nipv.nl", "source": "urlscan", "first_seen": "2026-12-13T17:11:19+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "servicedesk.nipv.nl", "source": "urlscan", "first_seen": "2026-12-13T17:11:19+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "tgv-acceptatie.nipv.nl", "source": "urlscan", "first_seen": "2026-12-13T17:11:19+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}
+{"host": "werkenbij.nipv.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:47:51+00:00", "last_seen": "2026-12-13T17:11:19+00:00"}

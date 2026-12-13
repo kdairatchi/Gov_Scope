@@ -1,3 +1,4 @@
-{"host": "actueel.nl-alert.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:48:09+00:00", "last_seen": "2026-11-13T10:48:09+00:00"}
-{"host": "toolkit.nl-alert.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:48:09+00:00", "last_seen": "2026-11-13T10:48:09+00:00"}
-{"host": "www.nl-alert.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:48:09+00:00", "last_seen": "2026-11-13T10:48:09+00:00"}
+{"host": "actueel.nl-alert.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:48:09+00:00", "last_seen": "2026-12-13T17:11:27+00:00"}
+{"host": "toolkit.nl-alert.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:48:09+00:00", "last_seen": "2026-12-13T17:11:27+00:00"}
+{"host": "www.nl-alert.nl", "source": "commoncrawl", "first_seen": "2026-11-13T10:48:09+00:00", "last_seen": "2026-12-13T17:11:27+00:00"}
+{"host": "www.nl-alert.nl", "source": "urlscan", "first_seen": "2026-12-13T17:11:27+00:00", "last_seen": "2026-12-13T17:11:27+00:00"}

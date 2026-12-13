@@ -8369,6 +8369,7 @@ dev.cbrnsecurity.nctv.nl
 dev.kennisbankterrorisme.nctv.nl
 elearning-atb.nctv.nl
 elearning-basiscrisisbeheersing.nctv.nl
+elearning-dierenrechtenextremisme.nctv.nl
 elearning-irb.nctv.nl
 elearning-lcp-egt.nctv.nl
 elearning-zvjz-medewerkers.nctv.nl
@@ -8564,6 +8565,7 @@ a-www.netherlandsworldwide.nl
 netherlandsworldwide.nl
 preview.netherlandsworldwide.nl
 track.netherlandsworldwide.nl
+update.netherlandsworldwide.nl
 www.netherlandsworldwide.nl
 netwerkplatteland.nl
 www.netwerkplatteland.nl
@@ -8608,6 +8610,7 @@ link.nipv.nl
 mail.nipv.nl
 mijn-a.nipv.nl
 mijn.nipv.nl
+nieuwsbrief.nipv.nl
 nipv.nl
 scenarioboeken.acceptatie.nipv.nl
 scenarioboeken.nipv.nl

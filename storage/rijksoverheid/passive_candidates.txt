@@ -647,6 +647,7 @@ bdortts.parlement.nl
 bedrijventeller.kvk.nl
 beeldarchief.rijkswaterstaat.nl
 beeldbank.cultureelerfgoed.nl
+beeldbank.nimh.nl
 beeldbank.rijkswaterstaat.nl
 beeldenbank.meertens.knaw.nl
 begrippen.hdsr.nl
@@ -1644,6 +1645,7 @@ kinderopvang.acc.toeslagen.nl
 kiosk.rijkswaterstaat.nl
 klantportaal.rvo.nl
 klas.oidji.nl
+kleding.nipv.nl
 klimaatagenda.minienm.nl
 klimaateffectatlas.rijkswaterstaat.nl
 kofax.raadvanstate.nl
@@ -1967,6 +1969,7 @@ mijn.leerhuisinformatiehuishouding.nl
 mijn.locatieregister.zorgaanbiedersportaal.nl
 mijn.melding.zorgaanbiedersportaal.nl
 mijn.ndw.nu
+mijn.nipv.nl
 mijn.parlement.nl
 mijn.raadvanstate.nl
 mijn.registersocialehygiene.nl
@@ -2763,6 +2766,7 @@ rstudio.rvb.rijkscloud.nl
 rstudio.rws.rijkscloud.nl
 rstudio.shinyproxy.ix.rijkscloud.nl
 rstudio.walter.rijkscloud.nl
+rvdr.nieuwsbriefrechtspraak.nl
 rvp.reis.idm.rvig.nl
 rvs-tg-srv.raadvanstate.nl
 rvsapi-kiwi-a.raadvanstate.nl
@@ -2832,6 +2836,8 @@ service.stopheling.nl
 servicecalls-a.politieacademie.nl
 servicecalls-t.politieacademie.nl
 servicecalls.politieacademie.nl
+servicedesk.jira.nipv.nl
+servicedesk.nipv.nl
 servicedesk.rijksoverheid.nl
 services.zorgcsp.nl
 sf.pbl.nl
@@ -3173,6 +3179,7 @@ testkamer.parlement.nl
 teverantwoordenregelingen.rijksoverheid.nl
 tftimesheets.pbl.nl
 tgox.rijkswaterstaat.nl
+tgv-acceptatie.nipv.nl
 themasites.pbl.nl
 thesaurus-a.politieacademie.nl
 thesaurus-az-a.politieacademie.nl
@@ -4114,9 +4121,11 @@ www.nederlandtegengeorganiseerdemisdaad.nl
 www.nederlandwereldwijd.nl
 www.netherlandsandyou.nl
 www.netherlandsworldwide.nl
+www.netwerkplatteland.nl
 www.netwerktoegang.politieacademie.nl
 www.newkidsontheweb.nlwww.meldknop.nl
 www.nieuwsbrief.examenblad.nl
+www.nieuwsbriefrechtspraak.nl
 www.nieuwstembiljet.nl
 www.nimh.nl
 www.nis.rijkswaterstaat.nl
@@ -4130,6 +4139,7 @@ www.nlhull.rijkswaterstaat.nl
 www.nlinfrankrijk.nl
 www.nlog.nl
 www.nlrdms.rijkswaterstaat.nl
+www.noordzeeloket.nl
 www.noos.matroos.rijkswaterstaat.nl
 www.novexrotterdamsehaven.nl
 www.npkd.nl
