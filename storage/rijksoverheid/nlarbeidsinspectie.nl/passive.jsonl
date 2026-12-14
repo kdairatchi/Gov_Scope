@@ -1,5 +1,15 @@
+{"host": "acceptatie.portaal.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "asbestovertredingen.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "feeds.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "opendata.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
 {"host": "portaal.nlarbeidsinspectie.nl", "source": "commoncrawl", "first_seen": "2026-11-14T09:48:29+00:00", "last_seen": "2026-12-13T17:12:24+00:00"}
+{"host": "portaal.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "resultaten.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
 {"host": "resultaten.nlarbeidsinspectie.nl", "source": "urlscan", "first_seen": "2026-11-13T10:49:14+00:00", "last_seen": "2026-11-14T09:48:29+00:00"}
+{"host": "test.portaal.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "test.resultaten.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "www.asbestovertredingen.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
 {"host": "www.nlarbeidsinspectie.nl", "source": "commoncrawl", "first_seen": "2026-11-14T09:48:29+00:00", "last_seen": "2026-12-13T17:12:24+00:00"}
-{"host": "www.nlarbeidsinspectie.nl", "source": "urlscan", "first_seen": "2026-12-13T17:12:24+00:00", "last_seen": "2026-12-13T17:12:24+00:00"}
-{"host": "www.nlarbeidsinspectie.nl", "source": "wayback", "first_seen": "2026-11-14T09:48:29+00:00", "last_seen": "2026-11-14T09:48:29+00:00"}
+{"host": "www.nlarbeidsinspectie.nl", "source": "crtsh", "first_seen": "2026-12-14T18:38:07+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "www.nlarbeidsinspectie.nl", "source": "urlscan", "first_seen": "2026-12-13T17:12:24+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}
+{"host": "www.nlarbeidsinspectie.nl", "source": "wayback", "first_seen": "2026-11-14T09:48:29+00:00", "last_seen": "2026-12-14T18:38:07+00:00"}

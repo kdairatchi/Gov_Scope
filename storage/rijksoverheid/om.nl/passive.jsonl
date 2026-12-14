@@ -31,6 +31,7 @@
 {"host": "mms-gw.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "mms1-gw.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "moordspel.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
+{"host": "moordzaak.om.nl", "source": "commoncrawl", "first_seen": "2026-12-14T18:48:54+00:00", "last_seen": "2026-12-14T18:48:54+00:00"}
 {"host": "moordzaak.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "mta-sts.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "mta.sts.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
@@ -64,6 +65,7 @@
 {"host": "www.mijn.acc.loket.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "www.moordzaak.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "www.murder-case.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
+{"host": "www.om.nl", "source": "commoncrawl", "first_seen": "2026-12-14T18:48:54+00:00", "last_seen": "2026-12-14T18:48:54+00:00"}
 {"host": "www.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "www.om.nl", "source": "urlscan", "first_seen": "2026-11-14T09:57:47+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
 {"host": "www.werkplekcb.om.nl", "source": "crtsh", "first_seen": "2026-11-15T10:20:12+00:00", "last_seen": "2026-11-15T10:20:12+00:00"}
