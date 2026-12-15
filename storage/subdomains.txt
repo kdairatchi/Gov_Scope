@@ -9197,6 +9197,7 @@ onehealth.nl
 www.onehealth.nl
 onslevendlandschap.nl
 werkplaats-acc.onslevendlandschap.nl
+werkplaats-tst.onslevendlandschap.nl
 werkplaats.onslevendlandschap.nl
 www.onslevendlandschap.nl
 onswater.nl
@@ -9708,6 +9709,7 @@ service.omgevingswet.overheid.nl
 service.perf.omgevingswet.overheid.nl
 service.pre.omgevingswet.overheid.nl
 service.tst2905.omgevingswet.overheid.nl
+skills.developer.overheid.nl
 smtp1.mijn.overheid.nl
 smtp2.mijn.overheid.nl
 smtp3.mijn.overheid.nl
@@ -9956,6 +9958,8 @@ fs.pbl.nl
 ftp.pbl.nl
 icer.pbl.nl
 infographics.pbl.nl
+jiraawxacc.pbl.nl
+jiraawxpro.pbl.nl
 jirafunctionapp.pbl.nl
 kwaliteitvanleven.pbl.nl
 leidraad.pbl.nl

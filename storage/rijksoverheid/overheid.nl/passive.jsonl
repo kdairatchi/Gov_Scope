@@ -1,2 +1,7 @@
+{"host": "algoritmes.overheid.nl", "source": "commoncrawl", "first_seen": "2026-12-15T22:44:09+00:00", "last_seen": "2026-12-15T22:44:09+00:00"}
 {"host": "auth.developer.overheid.nl", "source": "urlscan", "first_seen": "2026-11-15T10:23:58+00:00", "last_seen": "2026-11-15T10:23:58+00:00"}
-{"host": "open.overheid.nl", "source": "urlscan", "first_seen": "2026-11-15T10:23:58+00:00", "last_seen": "2026-11-15T10:23:58+00:00"}
+{"host": "mta-sts.digitaledienst.overheid.nl", "source": "urlscan", "first_seen": "2026-12-15T22:44:09+00:00", "last_seen": "2026-12-15T22:44:09+00:00"}
+{"host": "open.overheid.nl", "source": "urlscan", "first_seen": "2026-11-15T10:23:58+00:00", "last_seen": "2026-12-15T22:44:09+00:00"}
+{"host": "regels.overheid.nl", "source": "urlscan", "first_seen": "2026-12-15T22:44:09+00:00", "last_seen": "2026-12-15T22:44:09+00:00"}
+{"host": "schemas.developer.overheid.nl", "source": "urlscan", "first_seen": "2026-12-15T22:44:09+00:00", "last_seen": "2026-12-15T22:44:09+00:00"}
+{"host": "www.overheid.nl", "source": "commoncrawl", "first_seen": "2026-12-15T22:44:09+00:00", "last_seen": "2026-12-15T22:44:09+00:00"}

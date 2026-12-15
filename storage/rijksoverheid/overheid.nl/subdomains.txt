@@ -445,6 +445,7 @@ service.omgevingswet.overheid.nl
 service.perf.omgevingswet.overheid.nl
 service.pre.omgevingswet.overheid.nl
 service.tst2905.omgevingswet.overheid.nl
+skills.developer.overheid.nl
 smtp1.mijn.overheid.nl
 smtp2.mijn.overheid.nl
 smtp3.mijn.overheid.nl

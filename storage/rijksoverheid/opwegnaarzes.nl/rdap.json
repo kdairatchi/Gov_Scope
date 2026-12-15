@@ -1,13 +1,15 @@
 {
-  "observed_at": "2026-11-15T10:22:47+00:00",
+  "observed_at": "2026-12-15T22:41:09+00:00",
   "domain": "opwegnaarzes.nl",
   "ldhName": "opwegnaarzes.nl",
   "status": [
     "active"
   ],
   "nameservers": [
-    "alan.ns.cloudflare.com",
-    "rita.ns.cloudflare.com"
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
   ],
   "entities": [
     "RIJ038642-RIJKS",
