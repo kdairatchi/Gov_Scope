@@ -198,8 +198,9 @@
 {"host": "www.data.politie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
 {"host": "www.mail1.politie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
 {"host": "www.mail2.politie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
+{"host": "www.politie.nl", "source": "commoncrawl", "first_seen": "2026-12-16T14:03:31+00:00", "last_seen": "2026-12-16T14:03:31+00:00"}
 {"host": "www.politie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
-{"host": "www.politie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
+{"host": "www.politie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-12-16T14:03:31+00:00"}
 {"host": "www.politie.nl", "source": "wayback", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
 {"host": "www.spectra.politie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}
 {"host": "www.vs-anpr-producer-8085.politie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:40+00:00", "last_seen": "2026-11-16T11:08:40+00:00"}

@@ -10103,6 +10103,7 @@ bvid-kmar-opl.politie.nl
 bvid-kmar.politie.nl
 c2000-ras01.politie.nl
 c2000-ras02.politie.nl
+c2000-ras03.politie.nl
 carriere.politie.nl
 cbd.politie.nl
 chat.enlets.politie.nl
@@ -10209,12 +10210,17 @@ apps.politieacademie.nl
 attenderingen-a.politieacademie.nl
 attenderingen-t.politieacademie.nl
 attenderingen.politieacademie.nl
+attenderingsservice-a.politieacademie.nl
+attenderingsservice-t.politieacademie.nl
+attenderingsservice.politieacademie.nl
 autodiscover.politieacademie.nl
 autodiscover.webmail.politieacademie.nl
 backbone.politieacademie.nl
 bromtotaal.politieacademie.nl
 bronnen-t.politieacademie.nl
 bronnen.politieacademie.nl
+canvas-a.politieacademie.nl
+canvas-t.politieacademie.nl
 canvas.politieacademie.nl
 case360-a.politieacademie.nl
 case360-t.politieacademie.nl
@@ -10267,6 +10273,7 @@ leermiddelen-t.politieacademie.nl
 leermiddelen.politieacademie.nl
 lesrooster-t.politieacademie.nl
 lesrooster.politieacademie.nl
+login-a.politieacademie.nl
 login-t.politieacademie.nl
 loginsso.politieacademie.nl
 mail.politieacademie.nl
@@ -10325,6 +10332,7 @@ questback.politieacademie.nl
 sduwt.politieacademie.nl
 servicecalls-a.politieacademie.nl
 servicecalls-t.politieacademie.nl
+servicecalls.politieacademie.nl
 sftp.politieacademie.nl
 srv-ap-web186.politieacademie.nl
 sso.politieacademie.nl
@@ -10684,6 +10692,7 @@ dnt.rdw.nl
 do-it-a.rdw.nl
 do-it.rdw.nl
 documentnummercontroleren.rdw.nl
+documentopnieuwaanvragen.rdw.nl
 dr-prd-apk-handboek-aw8ldacdcqe.rdw.nl
 dr-prd-cms-bqopbqsgcay.rdw.nl
 dr-prd-handboek-aw8ldacdcqe.rdw.nl
@@ -10702,6 +10711,7 @@ e-invoices-in.rdw.nl
 ebms-gw-we.azr.cld.int.rdw.nl
 ebms-gw-we.cld.int.rdw.nl
 ecoc.rdw.nl
+ecocbeheer.rdw.nl
 ecocproxy.rdw.nl
 edd.rdw.nl
 edsclient.rdw.nl
@@ -10799,6 +10809,7 @@ lotus-a.rdw.nl
 lotus.rdw.nl
 lpg-handboek-oe5wphnfuua.rdw.nl
 lpg-handboek.rdw.nl
+lpgcontrole.rdw.nl
 lyncdiscover.rdw.nl
 machtigingondertekenen.rdw.nl
 mail.rdw.nl

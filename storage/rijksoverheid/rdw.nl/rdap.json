@@ -1,13 +1,11 @@
 {
-  "observed_at": "2026-11-17T11:35:32+00:00",
+  "observed_at": "2026-12-16T14:14:11+00:00",
   "domain": "rdw.nl",
   "ldhName": "rdw.nl",
   "status": [
     "active"
   ],
   "nameservers": [
-    "ns0067.secondary.cloudflare.com",
-    "ns0142.secondary.cloudflare.com",
     "ns10.rdw.nl",
     "ns7.rdw.nl",
     "ns8.rdw.nl",

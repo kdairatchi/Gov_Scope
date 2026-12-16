@@ -141,6 +141,7 @@ dnt.rdw.nl
 do-it-a.rdw.nl
 do-it.rdw.nl
 documentnummercontroleren.rdw.nl
+documentopnieuwaanvragen.rdw.nl
 dr-prd-apk-handboek-aw8ldacdcqe.rdw.nl
 dr-prd-cms-bqopbqsgcay.rdw.nl
 dr-prd-handboek-aw8ldacdcqe.rdw.nl
@@ -159,6 +160,7 @@ e-invoices-in.rdw.nl
 ebms-gw-we.azr.cld.int.rdw.nl
 ebms-gw-we.cld.int.rdw.nl
 ecoc.rdw.nl
+ecocbeheer.rdw.nl
 ecocproxy.rdw.nl
 edd.rdw.nl
 edsclient.rdw.nl
@@ -256,6 +258,7 @@ lotus-a.rdw.nl
 lotus.rdw.nl
 lpg-handboek-oe5wphnfuua.rdw.nl
 lpg-handboek.rdw.nl
+lpgcontrole.rdw.nl
 lyncdiscover.rdw.nl
 machtigingondertekenen.rdw.nl
 mail.rdw.nl

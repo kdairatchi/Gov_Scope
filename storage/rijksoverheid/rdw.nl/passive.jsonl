@@ -1,5 +1,6 @@
 {"host": "apk-handboek.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "authenticatie1.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
+{"host": "authenticatie1.rdw.nl", "source": "urlscan", "first_seen": "2026-12-16T14:14:11+00:00", "last_seen": "2026-12-16T14:14:11+00:00"}
 {"host": "authenticatie2.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "besluitontheffingendienst.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "demontagecode-aanvragen.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
@@ -14,9 +15,12 @@
 {"host": "ontheffingzero-emissieaanvragen.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "opdrachttottenaamstelling.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "opendata.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
+{"host": "opendata.rdw.nl", "source": "urlscan", "first_seen": "2026-12-16T14:14:11+00:00", "last_seen": "2026-12-16T14:14:11+00:00"}
 {"host": "ovi.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "papierenkentekenbewijsomwisselen.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
+{"host": "preview-apk-handboek.rdw.nl", "source": "urlscan", "first_seen": "2026-12-16T14:14:11+00:00", "last_seen": "2026-12-16T14:14:11+00:00"}
 {"host": "safefiletransfer.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
+{"host": "safefiletransfer.rdw.nl", "source": "urlscan", "first_seen": "2026-12-16T14:14:11+00:00", "last_seen": "2026-12-16T14:14:11+00:00"}
 {"host": "schorsen.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "snellemotorboten.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "tachograaf-handboek.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
@@ -35,5 +39,5 @@
 {"host": "voertuigoverzicht.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "voertuigrapportdownloaden.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
 {"host": "www.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}
-{"host": "www.rdw.nl", "source": "urlscan", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-17T11:35:32+00:00"}
+{"host": "www.rdw.nl", "source": "urlscan", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-12-16T14:14:11+00:00"}
 {"host": "zakelijk.rdw.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:18:03+00:00", "last_seen": "2026-11-16T11:18:03+00:00"}

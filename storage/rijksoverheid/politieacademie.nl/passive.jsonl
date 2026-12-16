@@ -60,7 +60,7 @@
 {"host": "kennisbank-api-az.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank-api-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank-api.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
-{"host": "kennisbank-api.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
+{"host": "kennisbank-api.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-12-16T14:04:11+00:00"}
 {"host": "kennisbank-az-a.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank-az-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank-az.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
@@ -70,7 +70,7 @@
 {"host": "kennisbank-beheer-az.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank-beheer-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank-beheer.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
-{"host": "kennisbank-beheer.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
+{"host": "kennisbank-beheer.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-12-16T14:04:11+00:00"}
 {"host": "kennisbank-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "kennisbank.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
@@ -144,7 +144,7 @@
 {"host": "srv-vm-srv422.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "srv-vm-srv620.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "srv-vm-srv621.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
-{"host": "sso.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
+{"host": "sso.politieacademie.nl", "source": "urlscan", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-12-16T14:04:11+00:00"}
 {"host": "ssologin-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "ssologin.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "sspr-p.politieacademie.nl", "source": "commoncrawl", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
@@ -164,6 +164,7 @@
 {"host": "verjaringschecker.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "vpn-test.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "vpn.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
+{"host": "vpn.politieacademie.nl", "source": "urlscan", "first_seen": "2026-12-16T14:04:11+00:00", "last_seen": "2026-12-16T14:04:11+00:00"}
 {"host": "vubis-az-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "vubis-az.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}
 {"host": "vubis-t.politieacademie.nl", "source": "crtsh", "first_seen": "2026-11-16T11:08:25+00:00", "last_seen": "2026-11-16T11:08:25+00:00"}

@@ -42,6 +42,7 @@ bvid-kmar-opl.politie.nl
 bvid-kmar.politie.nl
 c2000-ras01.politie.nl
 c2000-ras02.politie.nl
+c2000-ras03.politie.nl
 carriere.politie.nl
 cbd.politie.nl
 chat.enlets.politie.nl
