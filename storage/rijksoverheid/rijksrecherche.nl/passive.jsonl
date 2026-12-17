@@ -26,3 +26,4 @@
 {"host": "sip.rijksrecherche.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:19+00:00", "last_seen": "2026-11-18T12:01:19+00:00"}
 {"host": "webservices.rijksrecherche.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:19+00:00", "last_seen": "2026-11-18T12:01:19+00:00"}
 {"host": "www.rijksrecherche.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:19+00:00", "last_seen": "2026-11-18T12:01:19+00:00"}
+{"host": "www.rijksrecherche.nl", "source": "wayback", "first_seen": "2026-12-17T09:31:55+00:00", "last_seen": "2026-12-17T09:31:55+00:00"}
