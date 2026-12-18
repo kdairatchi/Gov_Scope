@@ -1,3 +1,11 @@
+{"host": "password.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "rvszoeksysteem.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "secure.grip.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "secure.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
 {"host": "securemail.rivm.nl", "source": "urlscan", "first_seen": "2026-11-18T12:03:43+00:00", "last_seen": "2026-11-18T12:03:43+00:00"}
-{"host": "www.rivm.nl", "source": "urlscan", "first_seen": "2026-11-18T12:03:43+00:00", "last_seen": "2026-11-18T12:03:43+00:00"}
+{"host": "support.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "webservice.prezies.osiris.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "webservice.sniv.osiris.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "webservice.soap.osiris.rivm.nl", "source": "urlscan", "first_seen": "2026-12-18T10:11:52+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
+{"host": "www.rivm.nl", "source": "urlscan", "first_seen": "2026-11-18T12:03:43+00:00", "last_seen": "2026-12-18T10:11:52+00:00"}
 {"host": "www.rivm.nl", "source": "wayback", "first_seen": "2026-11-18T12:03:43+00:00", "last_seen": "2026-11-18T12:03:43+00:00"}

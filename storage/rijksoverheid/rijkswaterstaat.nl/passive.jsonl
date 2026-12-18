@@ -99,6 +99,7 @@
 {"host": "bas.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "bathymetrie.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "bbd.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "beeldarchief.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "beeldarchief.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "beeldbank.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "beheer.acp.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -110,6 +111,7 @@
 {"host": "beheer.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "beheer.tst.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "beterbediend.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "bezoekerscentrum.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "bezoekerscentrum.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "bezoekerscentrum.rijkswaterstaat.nl", "source": "urlscan", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "bgv.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -165,7 +167,9 @@
 {"host": "feeds.english.nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "feeds.nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "geluidregister.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "geo.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "geo.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "geo.rijkswaterstaat.nl", "source": "urlscan", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "geodata.acceptatie.liwo.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "geodata.test.liwo.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "geoservices.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -179,6 +183,7 @@
 {"host": "hld.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "iam-ext.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "iam.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "iam.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "iam.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "ibeno.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "icalk.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -228,6 +233,7 @@
 {"host": "livesign.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "liwo.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "loket.acceptatie.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "loket.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "loket.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "magazines.english.nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "magazines.nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -235,6 +241,7 @@
 {"host": "magazinesintern.nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "mailtrap.test.bezoekerscentrum.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "mailtrap.uat.bezoekerscentrum.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "maps.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "maps.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "mars.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "mars2.ptp.acc-inloggen.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -248,6 +255,7 @@
 {"host": "mq1.esb.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "mq2.esb.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "nexus-ivp.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "nieuwsbrieven.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "nis.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "nlhull.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -261,6 +269,7 @@
 {"host": "ontw.geoservices.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "ontwikkel.esb.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "ontwikkel.esb.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "open.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "open.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "openam.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "opendata.english.nieuwsbrieven.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -270,6 +279,7 @@
 {"host": "overstroomik.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "owas.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "p8.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "pgr-ext.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "pgr-ext.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "pilot.sluisplanning.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "port-enc.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -345,6 +355,7 @@
 {"host": "staging.tridion.api.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "staging.werkenbij.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "staging.werkenbij.tridion.api.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "standaarden.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "standaarden.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "static.acp.live.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "static.acp.live.werkenbij.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -369,6 +380,7 @@
 {"host": "svs.ptp.inloggen.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "t01062013.botova.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "taranis.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "techniekacademie.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "techniekacademie.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "test-werkplek.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "test.amice.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -440,6 +452,7 @@
 {"host": "webstats.test.bezoekerscentrum.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "webstats.uat.bezoekerscentrum.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "werkenbij.api.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "werkenbij.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "werkenbij.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "werkplek-mfapoc.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "werkplek-poc.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -605,9 +618,10 @@
 {"host": "www.protide.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "www.prs.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "www.rastoken.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "www.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "www.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
-{"host": "www.rijkswaterstaat.nl", "source": "urlscan", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
-{"host": "www.rijkswaterstaat.nl", "source": "wayback", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "www.rijkswaterstaat.nl", "source": "urlscan", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
+{"host": "www.rijkswaterstaat.nl", "source": "wayback", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "www.rws-ipbw-pdb001.ad.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "www.rws-ipvw-sco002.ad.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "www.rws.beheer.api.prd.web8.intranet.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
@@ -703,4 +717,5 @@
 {"host": "zaaksteem-acc.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "zaaksysteem-acc.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
 {"host": "zaaksysteem.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}
+{"host": "zwerfafval.rijkswaterstaat.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:25+00:00", "last_seen": "2026-12-18T10:09:25+00:00"}
 {"host": "zwerfafval.rijkswaterstaat.nl", "source": "crtsh", "first_seen": "2026-11-18T12:02:38+00:00", "last_seen": "2026-11-18T12:02:38+00:00"}

@@ -21,5 +21,6 @@
 {"host": "opendata.rijksvastgoedbedrijf.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:59+00:00", "last_seen": "2026-11-18T12:01:59+00:00"}
 {"host": "projecten.rijksvastgoedbedrijf.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:59+00:00", "last_seen": "2026-11-18T12:01:59+00:00"}
 {"host": "www.magazinesintern.rijksvastgoedbedrijf.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:59+00:00", "last_seen": "2026-11-18T12:01:59+00:00"}
+{"host": "www.rijksvastgoedbedrijf.nl", "source": "commoncrawl", "first_seen": "2026-12-18T10:09:37+00:00", "last_seen": "2026-12-18T10:09:37+00:00"}
 {"host": "www.rijksvastgoedbedrijf.nl", "source": "crtsh", "first_seen": "2026-11-18T12:01:59+00:00", "last_seen": "2026-11-18T12:01:59+00:00"}
 {"host": "www.rijksvastgoedbedrijf.nl", "source": "wayback", "first_seen": "2026-11-18T12:01:59+00:00", "last_seen": "2026-11-18T12:01:59+00:00"}

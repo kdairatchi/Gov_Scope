@@ -20,6 +20,7 @@ acp.live.werkenbij.rijkswaterstaat.nl
 acp.staging.rijkswaterstaat.nl
 acp.staging.werkenbij.rijkswaterstaat.nl
 ags.rijkswaterstaat.nl
+agw-esb.rijkswaterstaat.nl
 alliant.rijkswaterstaat.nl
 am.rijkswaterstaat.nl
 bathymetrie.rijkswaterstaat.nl
@@ -115,6 +116,7 @@ techniekacademie.rijkswaterstaat.nl
 test.bezoekerscentrum.rijkswaterstaat.nl
 test.botova.rijkswaterstaat.nl
 test.esb.rijkswaterstaat.nl
+test.spin.rijkswaterstaat.nl
 test.spin2.rijkswaterstaat.nl
 test.tws-esb.rijkswaterstaat.nl
 tmxweb.rijkswaterstaat.nl

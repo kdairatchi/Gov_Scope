@@ -275,6 +275,7 @@ acc-windviewer.rvo.nl
 acc-wlo2015.pbl.nl
 acc-www.om.nl
 acc-www.pbl.nl
+acc.alarmmodule.rws.nl
 acc.apigw-a.api.rvr.org
 acc.avgregisterrijksoverheid.nl
 acc.beheer.rijksictdashboard.nl
@@ -1986,6 +1987,7 @@ mam.politie.nl
 map-acceptatie.sawa-vth.nl
 map.sawa-vth.nl
 maps.rijkswaterstaat.nl
+maps.rws.nl
 mapservices.pbl.nl
 marba.svb.nl
 marktscan.kvk.nl
@@ -2396,6 +2398,7 @@ papiamentu.zorgenjeugdcn.nl
 papierenkentekenbewijsomwisselen.rdw.nl
 participantapi.postcovidonderzoek.nl
 password.pbl.nl
+password.rivm.nl
 passwordreset.rijksdienstcn.com
 paulisgek.raadvanstate.nl
 pbl-dc-w01p.int.pbl.nl
@@ -2889,6 +2892,7 @@ rvsapi.raadvanstate.nl
 rvsapiacc.raadvanstate.nl
 rvsapidev.raadvanstate.nl
 rvsapitst.raadvanstate.nl
+rvszoeksysteem.rivm.nl
 rws-ipbw-pdb001.ad.rijkswaterstaat.nl
 rws-ipvw-sco002.ad.rijkswaterstaat.nl
 rws.beheer.api.acc.web8.intranet.rijkswaterstaat.nl
@@ -2934,7 +2938,9 @@ secure-bvi-a.politie.nl
 secure-bvi-test.politie.nl
 secure-bvi.politie.nl
 secure-ows.rijkswaterstaat.nl
+secure.grip.rivm.nl
 secure.pbl.nl
+secure.rivm.nl
 secure.svb.nl
 secure.zorgcsp.nl
 secure3.svb.nl
@@ -3178,10 +3184,12 @@ studiefinanciering.rijksdienstcn.com
 superset.demo.ix.rijkscloud.nl
 superset.dev.fib.ienw.rijkscloud.nl
 support.huc.knaw.nl
+support.rivm.nl
 survey.pbl.nl
 sv1702757.dwr.rijksoverheid.nl
 svbappa.svb.nl
 svbappo.svb.nl
+svk-login.rws.nl
 svn.pbl.nl
 svn.rijksoverheid.nl
 svs.ptp.acc-inloggen.rijkswaterstaat.nl
@@ -3545,6 +3553,9 @@ webportal.pbl.nl
 webservice-acc.energiebesparingsverkenner.rvo.nl
 webservice-acc1.energiebesparingsverkenner.rvo.nl
 webservice.energiebesparingsverkenner.rvo.nl
+webservice.prezies.osiris.rivm.nl
+webservice.sniv.osiris.rivm.nl
+webservice.soap.osiris.rivm.nl
 webservices.acceptatie.tenderned.nl
 webservices.om.nl
 webservices.pbl.nl
@@ -4463,7 +4474,9 @@ www.rijkswaterstaatstrooit.nl
 www.risicotoolboxbodem.nl
 www.rivm.atlasleefomgeving.nl
 www.rivm.nl
+www.ruimtelijkeordening.nl
 www.ruimtelijkeplannen.nl
+www.ruimtevoorderivier.nl
 www.rvig.nl
 www.rvihh.nl
 www.rvo.nl
@@ -4474,10 +4487,12 @@ www.rws.beheer.api.prd.web8.intranet.rijkswaterstaat.nl
 www.rws.beheer.web.prd.web8.intranet.rijkswaterstaat.nl
 www.rws.nl
 www.rwseconomie.nl
+www.rwsinnoveert.nl
 www.rwsnatura2000.nl
 www.rwsverkeersinfo.nl
 www.rxe-zsdms.rijkswaterstaat.nl
 www.samenbouwenaanbereikbaarheid.nl
+www.samenmetenaanluchtkwaliteit.nl
 www.samenwerkingrijknoord.nl
 www.samenwerkingsplatform-dienstengww.nl
 www.sbr-nl.nl

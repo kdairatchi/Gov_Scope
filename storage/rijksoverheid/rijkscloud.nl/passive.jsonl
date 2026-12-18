@@ -1,15 +1,15 @@
 {"host": "abibzk.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "acceptatie-odc-noord.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
-{"host": "airflow.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
+{"host": "airflow.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-18T10:03:58+00:00"}
 {"host": "analytics.feni.ienw.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "analytics.ienw.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
-{"host": "api.acc.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
+{"host": "api.acc.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-18T10:03:58+00:00"}
 {"host": "api.cursus.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
-{"host": "api.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-11-17T11:41:23+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
+{"host": "api.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-11-17T11:41:23+00:00", "last_seen": "2026-12-18T10:03:58+00:00"}
 {"host": "api.ienw.ix.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "api.ix.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "api.performance.ix.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
-{"host": "api.test.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
+{"host": "api.test.data.ilt.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-18T10:03:58+00:00"}
 {"host": "apps.dstest.ix.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "apps.informatieproducten.test.duo.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "auth.jitsi.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
@@ -178,7 +178,7 @@
 {"host": "meet.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "menu.datascience.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "mijn-duo-zakelijk.dfront.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
-{"host": "minio.dev-datafabriek.ienw.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
+{"host": "minio.dev-datafabriek.ienw.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-18T10:03:58+00:00"}
 {"host": "monitor01.iaas.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "mrcdb.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "nc-a.rvb.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
@@ -279,7 +279,7 @@
 {"host": "scheveningen.rvb.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "sectransfer-acc.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "securetransfer.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
-{"host": "securetransfer.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
+{"host": "securetransfer.rijkscloud.nl", "source": "urlscan", "first_seen": "2026-12-17T09:27:54+00:00", "last_seen": "2026-12-18T10:03:58+00:00"}
 {"host": "sek.dfront.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "sensu.ix.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
 {"host": "sentry.iaas.rijkscloud.nl", "source": "crtsh", "first_seen": "2026-11-18T11:57:45+00:00", "last_seen": "2026-12-17T09:27:54+00:00"}
