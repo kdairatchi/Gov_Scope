@@ -26,6 +26,7 @@
 {"host": "www.m.slo.nl", "source": "crtsh", "first_seen": "2026-11-20T11:32:44+00:00", "last_seen": "2026-11-20T11:32:44+00:00"}
 {"host": "www.radius.slo.nl", "source": "crtsh", "first_seen": "2026-11-20T11:32:44+00:00", "last_seen": "2026-11-20T11:32:44+00:00"}
 {"host": "www.slo.nl", "source": "crtsh", "first_seen": "2026-11-20T11:32:44+00:00", "last_seen": "2026-11-20T11:32:44+00:00"}
+{"host": "www.slo.nl", "source": "urlscan", "first_seen": "2026-12-19T09:51:01+00:00", "last_seen": "2026-12-19T09:51:01+00:00"}
 {"host": "www.slo.nl", "source": "wayback", "first_seen": "2026-11-20T11:32:44+00:00", "last_seen": "2026-11-20T11:32:44+00:00"}
 {"host": "www.telewerkportal.slo.nl", "source": "crtsh", "first_seen": "2026-11-20T11:32:44+00:00", "last_seen": "2026-11-20T11:32:44+00:00"}
 {"host": "www.webmail.slo.nl", "source": "crtsh", "first_seen": "2026-11-20T11:32:44+00:00", "last_seen": "2026-11-20T11:32:44+00:00"}

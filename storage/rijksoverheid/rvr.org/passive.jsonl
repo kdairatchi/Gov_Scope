@@ -28,7 +28,7 @@
 {"host": "kenniswijzer.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "login-acc.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "login-test.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
-{"host": "login-test.rvr.org", "source": "urlscan", "first_seen": "2026-12-18T10:16:21+00:00", "last_seen": "2026-12-18T10:16:21+00:00"}
+{"host": "login-test.rvr.org", "source": "urlscan", "first_seen": "2026-12-18T10:16:21+00:00", "last_seen": "2026-12-19T09:37:45+00:00"}
 {"host": "login.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "mail.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "mediation.online.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
@@ -79,5 +79,6 @@
 {"host": "www.redactie.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "www.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "www.rvr.org", "source": "urlscan", "first_seen": "2026-11-18T12:07:48+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
+{"host": "www.rvr.org", "source": "wayback", "first_seen": "2026-12-19T09:37:45+00:00", "last_seen": "2026-12-19T09:37:45+00:00"}
 {"host": "www.vtlb.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}
 {"host": "www.wbtv-test-mendix.rvr.org", "source": "crtsh", "first_seen": "2026-11-19T11:39:19+00:00", "last_seen": "2026-11-19T11:39:19+00:00"}

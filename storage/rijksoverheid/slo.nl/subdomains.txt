@@ -38,6 +38,7 @@ klassieketalen.slo.nl
 kunstcultuur.slo.nl
 kunstzinnigeorientatie.slo.nl
 leerganglob.slo.nl
+leerlijnen.slo.nl
 leerplanevaluatie.slo.nl
 leerplaninbeeld.slo.nl
 loket.slo.nl
@@ -76,8 +77,10 @@ www.curriculumvandetoekomst.slo.nl
 www.cursuscurriculumontwerp.slo.nl
 www.danstijd.slo.nl
 www.doorstroomvmbo.slo.nl
+www.durftecombineren.slo.nl
 www.formatiefevalueren.slo.nl
 www.freesport.slo.nl
+www.gezondeleefstijl.slo.nl
 www.handreiking-se-wiskundea-havo.slo.nl
 www.handreiking-se-wiskundea-vwo.slo.nl
 www.handreiking-se-wiskundeb-havo.slo.nl
@@ -89,12 +92,15 @@ www.hogeredenkvaardigheden.slo.nl
 www.jongekind.slo.nl
 www.kunstzinnigeorientatie.slo.nl
 www.leerganglob.slo.nl
+www.mensmaatschappij.slo.nl
 www.module-denkprofielen.slo.nl
+www.natuurentechniek.slo.nl
 www.nederlands.slo.nl
 www.onderzoekinzesstappen.slo.nl
 www.passendeperspectieven.slo.nl
 www.redactie.slo.nl
 www.rekenboog.slo.nl
+www.rekeneninanderevakken.slo.nl
 www.rekenspel.slo.nl
 www.slo.nl
 www.wetenschapentechnologie.slo.nl
