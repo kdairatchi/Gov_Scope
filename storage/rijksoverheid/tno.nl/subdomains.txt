@@ -17,6 +17,7 @@ a-app-gitlab01-stor.tsn.tno.nl
 a-app-gitlab01.tsn.tno.nl
 a-app-gitlab81-stor.hex.tno.nl
 a-app-gitlab81.hex.tno.nl
+a-app-lcl01.hex.tno.nl
 a-app-lic02.tsn.tno.nl
 a-app-lims03.tsn.tno.nl
 a-app-osp-fe11.tsn.tno.nl
@@ -121,6 +122,7 @@ a-wan3-01.tno.nl
 a-wdw-032-temp.tno.nl
 a-web-cpa01.tsn.tno.nl
 a-web-cpa02.tsn.tno.nl
+a-web-df03.tsn.tno.nl
 a-web-df22.tsn.tno.nl
 a-web-itonics01.hex.tno.nl
 a-web-itonics02.hex.tno.nl
@@ -356,6 +358,7 @@ app-kanboard01.tsn.tno.nl
 app-kms01.tsn.tno.nl
 app-kms03.tsn.tno.nl
 app-lasdoos01.tsn.tno.nl
+app-lcl01.hex.tno.nl
 app-lic02.tsn.tno.nl
 app-lic03.tsn.tno.nl
 app-lic07.tsn.tno.nl
@@ -654,6 +657,7 @@ c-zln-001-v707.tno.nl
 c047527644.tsn.tno.nl
 camera01.tsn.tno.nl
 camera02.tsn.tno.nl
+cams.ci.tno.nl
 carpool.tno.nl
 casta.tno.nl
 cbw-ccn-006.tsn.tno.nl
@@ -907,6 +911,7 @@ dha-pager02.tno.nl
 diamonds.tno.nl
 digi-agro.sensorlab.tno.nl
 digitalpages.tno.nl
+digitalstack.tno.nl
 digitaltwinsminjv.tno.nl
 digitoegankelijkheid.tno.nl
 disk-4.labs.tno.nl
@@ -970,6 +975,10 @@ fan-ci.sensorlab.tno.nl
 fasttrack.tno.nl
 fighter-alpha-1.labs.tno.nl
 fighter-alpha-3.labs.tno.nl
+flexdb-acc.tno.nl
+flexdb-api.tno.nl
+flexdb-gui.tno.nl
+flexdb.tno.nl
 flexiblemanufacturing.tno.nl
 fmis.tno.nl
 focus.tno.nl
@@ -1105,6 +1114,7 @@ intern2.tno.nl
 intern3.tno.nl
 interne-vacatures.tno.nl
 inventory.hex.tno.nl
+ipam.tsn.tno.nl
 iphone.guest.tno.nl
 it-selfservice.tno.nl
 it-servicedesk.tno.nl
@@ -1342,6 +1352,8 @@ remote-logging.ntw.tno.nl
 repository.tno.nl
 resolver.tno.nl
 reviewhumanresearch.tno.nl
+ris-data.tno.nl
+ris.tno.nl
 rt-software.tno.nl
 saga.tno.nl
 sapkoppeling.tno.nl
@@ -1358,6 +1370,7 @@ solodb.tno.nl
 sonar-247.labs.tno.nl
 spacedata.tno.nl
 sql-app82.hex.tno.nl
+sql-pgwind81.hex.tno.nl
 sql-shp-ao02.tsn.tno.nl
 sql-solar01.hex.tno.nl
 sql-tba01.tsn.tno.nl
@@ -1473,6 +1486,7 @@ webmail.tno.nl
 wellatwork.hex.tno.nl
 werkenbij.tno.nl
 wiki.logisticslabs.tno.nl
+wind-api.tno.nl
 windmolens.tno.nl
 windows-53u1g1v.guest.tno.nl
 windows-9fmf37b.guest.tno.nl

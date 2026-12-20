@@ -41,6 +41,7 @@
 {"host": "authenticatie.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "authorizationconv2.entreepgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "autodiscover.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
+{"host": "autorization.entreepgb.svb.nl", "source": "commoncrawl", "first_seen": "2026-12-20T09:17:34+00:00", "last_seen": "2026-12-20T09:17:34+00:00"}
 {"host": "autorization.entreepgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "autorizationaccp.entreepgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "autorizationaccp2.entreepgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
@@ -230,6 +231,7 @@
 {"host": "secure3.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "secure4.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "secure5.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
+{"host": "secure5.svb.nl", "source": "urlscan", "first_seen": "2026-12-20T09:17:34+00:00", "last_seen": "2026-12-20T09:17:34+00:00"}
 {"host": "sfb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "sip.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "splunk-a.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
@@ -274,7 +276,7 @@
 {"host": "www.pgbverwerkingservicetest.entreepgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "www.prepropgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "www.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
-{"host": "www.svb.nl", "source": "urlscan", "first_seen": "2026-11-20T11:43:25+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
+{"host": "www.svb.nl", "source": "urlscan", "first_seen": "2026-11-20T11:43:25+00:00", "last_seen": "2026-12-20T09:17:34+00:00"}
 {"host": "www.svb.nl", "source": "wayback", "first_seen": "2026-11-20T11:43:25+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "www.test.entreepgb.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
 {"host": "www3.svb.nl", "source": "crtsh", "first_seen": "2026-11-21T10:43:16+00:00", "last_seen": "2026-11-21T10:43:16+00:00"}
