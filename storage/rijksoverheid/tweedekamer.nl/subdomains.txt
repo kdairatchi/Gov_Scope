@@ -160,6 +160,7 @@ werkenbij.test.tweedekamer.nl
 werkenbij.tweedekamer.nl
 woningcorporaties.tweedekamer.nl
 www.eunieuws.tweedekamer.nl
+www.huizenprijzen.tweedekamer.nl
 www.onderzoek.tweedekamer.nl
 www.tweedekamer.nl
 zaalreserveringen.tweedekamer.nl
