@@ -717,6 +717,7 @@ beheerwerkplekvpn.parlement.nl
 beleidsregels.om.nl
 beleidswijzer.rvr.org
 bereikbaarheid.ndw.nu
+bereken.uwbeslagvrijevoet.nl
 beslaghuis.politie.nl
 besluitontheffingendienst.rdw.nl
 bestellen.rijksoverheid.nl
@@ -4738,8 +4739,10 @@ www.uitwijk-vitaal.matroos.rijkswaterstaat.nl
 www.upnl-acc.mijn.rvo.nl
 www.upnl-acc.rvo.nl
 www.upnl.mijn.rvo.nl
+www.uwbeslagvrijevoet.nl
 www.uwv.nl
 www.uziregister.nl
+www.vaarweginformatie.nl
 www.validatie.nl
 www.vananaarbeter.nl
 www.vang-hha.nl
@@ -4748,10 +4751,15 @@ www.vechtstromen.nl
 www.vecobe.nl
 www.vegetatiemonitor.rijkswaterstaat.nl
 www.veiligepubliekedienstverlening.nl
+www.veiligheidsregioflevoland.nl
 www.veiligtatoeerenenpiercen.nl
 www.vera-2r.nl
+www.verbeterdekaart.nl
 www.verjaringschecker-t.politieacademie.nl
 www.verjaringschecker.politieacademie.nl
+www.verkiezingsuitslagen.nl
+www.versterkencyberweerbaarheid.nl
+www.versterkenweerbaarheid.nl
 www.veterinairberoepscollege.nl
 www.veterinairtuchtcollege.nl
 www.via15.nl
@@ -4773,6 +4781,7 @@ www.vrachtwagenheffing.nl
 www.vreemdelingenvisie.nl
 www.vs-anpr-producer-8085.politie.nl
 www.vtlb.rvr.org
+www.vtv2018.nl
 www.waarborg.nl
 www.waarderingskamer.nl
 www.wabinfo.rijkswaterstaat.nl
