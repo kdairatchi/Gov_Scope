@@ -1,20 +1,20 @@
 {
-  "observed_at": "2026-11-24T13:20:32+00:00",
+  "observed_at": "2026-12-23T09:42:17+00:00",
   "domain": "welcome-to-nl.nl",
   "ldhName": "welcome-to-nl.nl",
   "status": [
     "active"
   ],
   "nameservers": [
-    "ns0.transip.net",
-    "ns1.transip.nl",
-    "ns2.transip.eu"
+    "ns0.rijksoverheidnl.com",
+    "ns1.rijksoverheidnl.nl",
+    "ns2.rijksoverheidnl.eu",
+    "ns3.rijksoverheidnl.org"
   ],
   "entities": [
-    "HUM007051-TRAIP",
-    "HUM007052-TRAIP",
-    "HUM007053-TRAIP",
-    "0000",
-    "REDACTED-BY-SIDN"
+    "RIJ038642-RIJKS",
+    "DIE020959-RIJKS",
+    "DIE039938-RIJKS",
+    "0000"
   ]
 }
