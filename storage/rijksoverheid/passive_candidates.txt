@@ -1293,6 +1293,7 @@ feedback.atkm.nl
 feedback.risicotoolboxbodem.nl
 feeds.adviescollegeicttoetsing.nl
 feeds.adviescommissievolkenrecht.nl
+feeds.advisorycommitteeinternationallaw.nl
 feeds.arbeidsmigratieingoedebanen.nl
 feeds.arboportaal.nl
 feeds.asbestvrijdak.nl
@@ -2307,6 +2308,7 @@ open.waterschaplimburg.nl
 openam.rijkswaterstaat.nl
 opendata.adviescollegeicttoetsing.nl
 opendata.adviescommissievolkenrecht.nl
+opendata.advisorycommitteeinternationallaw.nl
 opendata.arbeidsmigratieingoedebanen.nl
 opendata.arboportaal.nl
 opendata.asbestvrijdak.nl
@@ -3855,6 +3857,7 @@ www.amlc.nl
 www.animalfreeinnovationtpi.nl
 www.anpr-producers.politie.nl
 www.antennebureau.nl
+www.antenneregister.nl
 www.api.abonneren.platformrijksoverheidonline.nl
 www.api.pbl.nl
 www.apop.intranet.esb.rijkswaterstaat.nl
