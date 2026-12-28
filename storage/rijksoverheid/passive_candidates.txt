@@ -2270,6 +2270,7 @@ oid.pkioverheid.nl
 oid.politie.nl
 ojb-s.rvo.nl
 ojb.rvo.nl
+old.belastingles.nl
 om-veld01.om.nl
 om-veld02.om.nl
 oma.politieacademie.nl
@@ -2439,6 +2440,7 @@ outlook.rvr.org
 outlook.svb.nl
 outlook2016.rvr.org
 outsite.rvr.org
+over-ons.belastingdienst.nl
 over.leeroverzicht.nl
 overstroomik.rijkswaterstaat.nl
 ovi.rdw.nl
