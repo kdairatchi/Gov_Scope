@@ -346,6 +346,7 @@ acceptatie.bbuem.rijkswaterstaat.nl
 acceptatie.bct.tsp.minienw.nl
 acceptatie.behandel.diergeneeskunderegister.nl
 acceptatie.behandel.hulpmiddelen.farmatec.nl
+acceptatie.beheer.developer.cibg.nl
 acceptatie.beheer.diergeneeskunderegister.nl
 acceptatie.beheer.ncpeh.nl
 acceptatie.beheer.zorgaanbiedersportaal.nl
@@ -354,6 +355,7 @@ acceptatie.bidbook.eu
 acceptatie.blis-dist.intranet.rijkswaterstaat.nl
 acceptatie.bmm.rijkswaterstaat.nl
 acceptatie.botova.rijkswaterstaat.nl
+acceptatie.burgernet.nl
 acceptatie.config.internetsearch.intranet.rijkswaterstaat.nl
 acceptatie.docgen2.intranet.rijkswaterstaat.nl
 acceptatie.esb.intranet.rijkswaterstaat.nl
@@ -399,6 +401,7 @@ acceptatie.portaal.nlarbeidsinspectie.nl
 acceptatie.portaal.pns.nl
 acceptatie.primavera.intranet.rijkswaterstaat.nl
 acceptatie.proxy-scim.rijkswaterstaat.nl
+acceptatie.publicwebservices.cibg.nl
 acceptatie.sawa-vth.nl
 acceptatie.secure.zorgcsp.nl
 acceptatie.services.zorgcsp.nl
@@ -447,6 +450,8 @@ acmetest-acc.pbl.nl
 acmetest.acc.pbl.nl
 acp.live.rijkswaterstaat.nl
 acp.live.werkenbij.rijkswaterstaat.nl
+actie-acc.burgernet.nl
+actie.burgernet.nl
 activesync-ota.parlement.nl
 activesync.parlement.nl
 activesync.svb.nl
@@ -475,6 +480,7 @@ aire.werkplaatsvoorlandbouwennatuur.nl
 airflow.data.ilt.rijkscloud.nl
 airqualitymodeling.tno.nl
 ais.rijkswaterstaat.nl
+alerteren.burgernet.nl
 algoritmes.overheid.nl
 alliant.rijkswaterstaat.nl
 alumni.tno.nl
@@ -497,6 +503,7 @@ analytics.ienw.rijkscloud.nl
 analytics.politie.nl
 anpr-producers-acc.politie.nl
 anpr-producers.politie.nl
+antwoord.cbs.nl
 aoep-iam.rvo.nl
 api-acc.kansspelautoriteit.nl
 api-proeftuin-acc.kansspelautoriteit.nl
@@ -546,9 +553,11 @@ apop.esb.intranet.rijkswaterstaat.nl
 apop.intranet.esb.rijkswaterstaat.nl
 apothekerskast.riec.nl
 app-a.svb.nl
+app-acc.burgernet.nl
 app-o.svb.nl
 app-t.svb.nl
 app-test.raadvanstate.nl
+app.burgernet.nl
 app.dagvandeforensischezorg.nl
 app.nationaleconferentieduurzamemobiliteit.nl
 app.politie.nl
@@ -605,6 +614,7 @@ arlocalbox.rekenkamer.nl
 artifactory.rijksoverheid.nl
 asbestovertredingen.nlarbeidsinspectie.nl
 asign.openam.rijkswaterstaat.nl
+assistent.cbs.nl
 assyst-a.svb.nl
 assyst-t.svb.nl
 assyst.svb.nl
@@ -627,6 +637,7 @@ auth-edu.mijnoctrooi.mypage.rvo.nl
 auth-iam.mijnoctrooi.mypage.rvo.nl
 auth-preprod-iam.mijnoctrooi.mypage.rvo.nl
 auth-preprod.mijnoctrooi.mypage.rvo.nl
+auth.acceptatie.cbs.nl
 auth.atabase.gratisvog.nl
 auth.developer.overheid.nl
 auth.jitsi.rijkscloud.nl
@@ -690,6 +701,8 @@ bdortts-acc.parlement.nl
 bdortts.parlement.nl
 bedrijventeller.kvk.nl
 beeldarchief.rijkswaterstaat.nl
+beeldbank-beheer.cbs.nl
+beeldbank.cbs.nl
 beeldbank.cultureelerfgoed.nl
 beeldbank.nimh.nl
 beeldbank.rijkswaterstaat.nl
@@ -697,6 +710,7 @@ beeldenbank.meertens.knaw.nl
 begrippen.hdsr.nl
 begrippen.waterschaplimburg.nl
 behandel.hulpmiddelen.farmatec.nl
+beheer-acc.burgernet.nl
 beheer-acc.energiebesparingsverkenner.rvo.nl
 beheer-acc1.energiebesparingsverkenner.rvo.nl
 beheer.acp.rijkswaterstaat.nl
@@ -704,6 +718,8 @@ beheer.api.acp.rijkswaterstaat.nl
 beheer.api.ont.rijkswaterstaat.nl
 beheer.api.rijkswaterstaat.nl
 beheer.api.tst.rijkswaterstaat.nl
+beheer.burgernet.nl
+beheer.developer.cibg.nl
 beheer.diergeneeskunderegister.nl
 beheer.energiebesparingsverkenner.rvo.nl
 beheer.ncpeh.nl
@@ -721,6 +737,7 @@ bereikbaarheid.ndw.nu
 bereken.uwbeslagvrijevoet.nl
 beslaghuis.politie.nl
 besluitontheffingendienst.rdw.nl
+bestandslevering.cbs.nl
 bestellen.rijksoverheid.nl
 besvpn.rijksdienstcn.com
 beta-acc.kcwj.nl
@@ -948,7 +965,10 @@ d7.rvo.nl
 da.ofgv.nl
 dailin.rijksrecherche.nl
 dans.knaw.nl
+dashboard-acc.burgernet.nl
+dashboard-acceptatie.burgernet.nl
 dashboard.analytics.ienw.rijkscloud.nl
+dashboard.burgernet.nl
 dashboard.digitoegankelijk.nl
 dashboards-at.dstrial-inspectieraad.rijkscloud.nl
 dashboards-private.ilt.rijkscloud.nl
@@ -1178,6 +1198,7 @@ english.autoriteitnvs.nl
 english.avghelpdeskzorg.nl
 english.awti.nl
 english.bigregister.nl
+english.campagnetoolkits.nl
 english.cannabisbureau.nl
 english.cbg-meb.nl
 english.cbgjaarverslag.nl
@@ -1303,6 +1324,8 @@ feeds.autoriteitnvs.nl
 feeds.avghelpdeskzorg.nl
 feeds.awti.nl
 feeds.beheerautoriteitwaddenzee.nl
+feeds.bureautoetsinginvesteringen.nl
+feeds.campagnetoolkits.nl
 feeds.circulairinkopen.nl
 feeds.cybersecuritycouncil.nl
 feeds.deutsch.postedworkers.nl
@@ -1311,6 +1334,7 @@ feeds.english.arboportaal.nl
 feeds.english.autoriteitnvs.nl
 feeds.english.avghelpdeskzorg.nl
 feeds.english.awti.nl
+feeds.english.campagnetoolkits.nl
 feeds.english.euthanasiecommissie.nl
 feeds.english.expertisecentrummggz.nl
 feeds.english.farmatec.nl
@@ -1651,6 +1675,7 @@ ise-sda.mgmtdwr.rijksoverheid.nl
 isms.intranet.rijkswaterstaat.nl
 iuc-acceptatie.rijkscloud.nl
 iuc-wsgi-acc.rijkscloud.nl
+iv3-controle.cbs.nl
 ivisit.intranet.rijkswaterstaat.nl
 ivo.nvwa.nl
 ivs.intranet.rijkswaterstaat.nl
@@ -1765,6 +1790,7 @@ kinderopvang.acc.toeslagen.nl
 kiosk.rijkswaterstaat.nl
 klanten.waarborg.nl
 klantportaal.rvo.nl
+klanttoegang.cbs.nl
 klas.oidji.nl
 kleding.nipv.nl
 klimaatagenda.minienm.nl
@@ -1849,6 +1875,7 @@ login-acc.rvr.org
 login-t.politieacademie.nl
 login-test.rvr.org
 login.acceptatie.portaal.pns.nl
+login.cbs.nl
 login.idm.rvig.nl
 login.mijncn.nl
 login.parlement.nl
@@ -1898,11 +1925,13 @@ magazines.arboportaal.nl
 magazines.autoriteitnvs.nl
 magazines.avghelpdeskzorg.nl
 magazines.awti.nl
+magazines.campagnetoolkits.nl
 magazines.deutsch.postedworkers.nl
 magazines.english.arboportaal.nl
 magazines.english.autoriteitnvs.nl
 magazines.english.avghelpdeskzorg.nl
 magazines.english.awti.nl
+magazines.english.campagnetoolkits.nl
 magazines.english.euthanasiecommissie.nl
 magazines.english.expertisecentrummggz.nl
 magazines.english.farmatec.nl
@@ -1958,11 +1987,13 @@ magazinesintern.arboportaal.nl
 magazinesintern.autoriteitnvs.nl
 magazinesintern.avghelpdeskzorg.nl
 magazinesintern.awti.nl
+magazinesintern.campagnetoolkits.nl
 magazinesintern.deutsch.postedworkers.nl
 magazinesintern.english.arboportaal.nl
 magazinesintern.english.autoriteitnvs.nl
 magazinesintern.english.avghelpdeskzorg.nl
 magazinesintern.english.awti.nl
+magazinesintern.english.campagnetoolkits.nl
 magazinesintern.english.expertisecentrummggz.nl
 magazinesintern.english.farmatec.nl
 magazinesintern.english.kabinetvandekoning.nl
@@ -2009,6 +2040,7 @@ magazinesintern.sodm.nl
 magazinesintern.strafrechtketen.nl
 magazinesintern.werkenbijdeeu.nl
 mail.bofeb.nl
+mail.bureauwsnp.nl
 mail.dgdoobi.rijkscloud.nl
 mail.evenementenbureauvws.nl
 mail.farmingthefuture.nl
@@ -2097,6 +2129,7 @@ mftacc.svb.nl
 mftweb-o.svb.nl
 mftweb-p.svb.nl
 mgw.svb.nl
+microdata.cbs.nl
 mijn-a.raadvanstate.nl
 mijn-duo-zakelijk.dfront.rijkscloud.nl
 mijn-t.raadvanstate.nl
@@ -2275,6 +2308,7 @@ old.belastingles.nl
 om-veld01.om.nl
 om-veld02.om.nl
 oma.politieacademie.nl
+onderhoud.cbs.nl
 onderhoud.politieacademie.nl
 onderzoek.politie.nl
 onderzoek.rijksoverheid.nl
@@ -2319,12 +2353,15 @@ opendata.auditdienstrijk.nl
 opendata.autoriteitnvs.nl
 opendata.avghelpdeskzorg.nl
 opendata.awti.nl
+opendata.bureautoetsinginvesteringen.nl
+opendata.campagnetoolkits.nl
 opendata.circulairinkopen.nl
 opendata.deutsch.postedworkers.nl
 opendata.english.arboportaal.nl
 opendata.english.autoriteitnvs.nl
 opendata.english.avghelpdeskzorg.nl
 opendata.english.awti.nl
+opendata.english.campagnetoolkits.nl
 opendata.english.euthanasiecommissie.nl
 opendata.english.expertisecentrummggz.nl
 opendata.english.farmatec.nl
@@ -2511,6 +2548,7 @@ piwik.examenblad.nl
 piwik.pbl.nl
 piwik2.examenblad.nl
 platformafpakken.fiod.nl
+plein.burgernet.nl
 plek.zorginstituutnederland.nl
 plekchecker.rvo.nl
 pm-bounces.ndw.nu
@@ -2520,6 +2558,7 @@ poc-intranet.rvo.nl
 poc.slimwatermanagement.nl
 polaris.rvo.nl
 politie-acc.rvr.org
+politie-alert.burgernet.nl
 politie.rvr.org
 pop.werkenbijuwvinit.nl
 por.pkioverheid.nl
@@ -3046,6 +3085,8 @@ servicecalls.politieacademie.nl
 servicedesk.jira.nipv.nl
 servicedesk.nipv.nl
 servicedesk.rijksoverheid.nl
+services-acc.burgernet.nl
+services.burgernet.nl
 services.zorgcsp.nl
 sf.pbl.nl
 sfb.svb.nl
@@ -3349,6 +3390,7 @@ test.beheer.rijksictdashboard.nl
 test.bezoekerscentrum.rijkswaterstaat.nl
 test.bidbook.eu
 test.botova.rijkswaterstaat.nl
+test.burgernet.nl
 test.connectie.esb.rijkswaterstaat.nl
 test.control.ictu.nl
 test.coronadashboard.rijksoverheid.nl
@@ -3506,6 +3548,7 @@ upnl-zw.mijn.rvo.nl
 upnl.mijn.rvo.nl
 upri-roes-rvs.preprod.rvo.nl
 upri-roes-rvs.prod.rvo.nl
+uptime.bureauwbtv.nl
 uptime.rvr.org
 ut-pap-iseadm1.rijkswaterstaat.nl
 uur.meldknop.nl
@@ -3721,6 +3764,8 @@ workspaces-a.svb.nl
 workspaces.svb.nl
 wout.acceptatie.politie.nl
 wout.politie.nl
+ws-acc.bureauwsnp.nl
+ws.bureauwsnp.nl
 ws.test.bezoekerscentrum.rijkswaterstaat.nl
 ws.uat.bezoekerscentrum.rijkswaterstaat.nl
 ws3.slo.nl
@@ -3853,6 +3898,7 @@ www.ags.rijkswaterstaat.nl
 www.aiddata.rvo.nl
 www.ais.rijkswaterstaat.nl
 www.aivd.nl
+www.alerteren.burgernet.nl
 www.algemenebestuursdienst.nl
 www.allesoverbiologisch.nl
 www.am.rijkswaterstaat.nl
@@ -3950,6 +3996,7 @@ www.campagnetoolkits.nl
 www.cannabisbureau.nl
 www.canvas.politieacademie.nl
 www.caorijk.nl
+www.carbonbudgetexplorer.eu
 www.carbonbudgetexplorer.nl
 www.carriere.politie.nl
 www.case360.politieacademie.nl
@@ -3964,9 +4011,15 @@ www.cbtest.entreepgb.svb.nl
 www.cdn.politieacademie.nl
 www.cdn.test.bezoekerscentrum.rijkswaterstaat.nl
 www.cdn.uat.bezoekerscentrum.rijkswaterstaat.nl
+www.ceg.nl
 www.centralecommissiedierproeven.nl
+www.centruminternationaalrecht.nl
+www.cert.nl
+www.cggp.nl
 www.chat.kcwj.nl
 www.chatgpt.pbl.nl
+www.chemischestoffengoedgeregeld.nl
+www.cibg.nl
 www.cimlk.nl
 www.cip-overheid.nl
 www.circulairambachtscentrum.nl
@@ -4002,6 +4055,7 @@ www.cybersecuritycouncil.nl
 www.cybersecurityraad.nl
 www.da.ofgv.nl
 www.dagvandeforensischezorg.nl
+www.dashboard.burgernet.nl
 www.dashboardgroningen.nl
 www.daszogefietst.nl
 www.data.politie.nl
@@ -4294,6 +4348,7 @@ www.magazines.socialestabiliteit.nl
 www.magazinesintern.rijksoverheid.nl
 www.magazinesintern.rijksvastgoedbedrijf.nl
 www.magazinesrijkswaterstaat.nl
+www.mail.bureauwsnp.nl
 www.mail.parlement.nl
 www.mail.rvr.org
 www.mail.werkenbijdefensie.nl
@@ -4495,6 +4550,7 @@ www.platformafvalcirculair.nl
 www.platformnaarwerk.nl
 www.platformparticipatie.nl
 www.platformrijksoverheidonline.nl
+www.plein.burgernet.nl
 www.plekchecker.rvo.nl
 www.pns.nl
 www.poc.slimwatermanagement.nl
@@ -4891,6 +4947,7 @@ www.zetjefietshelmop.nl
 www.zetookdeknopom.nl
 www.zichtopnl.nl
 www.zichtopwijken.nl
+www.zoekeentolkvertaler.bureauwbtv.nl
 www.zorgaanbiedersportaal.nl
 www.zorgakkoorden.nl
 www.zorgbredecommunity.nl
@@ -4940,6 +4997,7 @@ zeden-t.politieacademie.nl
 zittingsagenda.raadvanstate.nl
 zmail.pns.nl
 zoek.officielebekendmakingen.nl
+zoekeentolkvertaler.bureauwbtv.nl
 zoeken.bigregister.nl
 zoeken.diergeneeskunderegister.nl
 zoeken.gratisvog.nl

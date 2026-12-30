@@ -28,6 +28,7 @@ apisimplex.cbs.nl
 argon2.cbs.nl
 assistent.cbs.nl
 auth.acceptatie.cbs.nl
+auth.cbs.nl
 auth.test.cbs.nl
 autodiscover.cbs.nl
 azwstatline.cbs.nl
@@ -192,6 +193,7 @@ revproxy.cbs.nl
 rgs.cbs.nl
 rivmopendata.cbs.nl
 rivmopendata2.cbs.nl
+sbi-api.acceptatie.cbs.nl
 sbi-api.cbs.nl
 sbi.cbs.nl
 sbi2008.cbs.nl
