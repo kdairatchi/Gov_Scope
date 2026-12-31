@@ -2333,8 +2333,19 @@ mail.contactpuntbouwproducten.nl
 owa.contactpuntbouwproducten.nl
 test.contactpuntbouwproducten.nl
 www.contactpuntbouwproducten.nl
+acceptatie.courtmh17.com
+cms.acceptatie.courtmh17.com
+cms.courtmh17.com
+cms.portal.courtmh17.com
+cms.test.courtmh17.com
+content.courtmh17.com
 courtmh17.com
+development.courtmh17.com
+test.courtmh17.com
+tm.courtmh17.com
+www.acceptatie.courtmh17.com
 www.courtmh17.com
+www.development.courtmh17.com
 www.covm.nl
 ad-ldap.cpb.nl
 airwatch-gw.cpb.nl
@@ -2536,6 +2547,7 @@ collabra.cvte.nl
 cvte.nl
 examenplein.cvte.nl
 mx2.cvte.nl
+onlyoffice.cvte.nl
 share.cvte.nl
 testcloud.cvte.nl
 www.cvte.nl

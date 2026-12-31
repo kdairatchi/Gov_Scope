@@ -1,2 +1,13 @@
+acceptatie.courtmh17.com
+cms.acceptatie.courtmh17.com
+cms.courtmh17.com
+cms.portal.courtmh17.com
+cms.test.courtmh17.com
+content.courtmh17.com
 courtmh17.com
+development.courtmh17.com
+test.courtmh17.com
+tm.courtmh17.com
+www.acceptatie.courtmh17.com
 www.courtmh17.com
+www.development.courtmh17.com
